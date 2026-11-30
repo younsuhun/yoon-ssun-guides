@@ -35,7 +35,7 @@
 {% if installs %}<a class="toc-start" href="#quick-install">빠른 설치</a>{% endif %}
 {% for chapter in chapters %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
 {% if g.tools %}<details class="toc-group"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }}</summary>{% endif %}
-<ul>{% for name in headings %}<li><a href="#{{ prefix }}s{{ loop.index }}">{{ name }}</a></li>{% endfor %}</ul>
+<ul>{% for number, name in chapter.sections %}<li><a href="#{{ prefix }}s{{ number }}">{{ name }}</a></li>{% endfor %}</ul>
 {% if g.tools %}</details>{% endif %}{% endfor %}
 </nav></details></aside>
 <article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date %}<small>업데이트 {{ g.date }}</small>{% endif %}

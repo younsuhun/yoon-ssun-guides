@@ -69,9 +69,6 @@ stop caveman
 개발 질문 10개 출력 토큰 6,983 → /caveman 4,119 → /ultracave 2,693 (재측정 안 된 수치).
 효과의 상당 부분은 '간결하게 답하라'는 기본 지시에서 온다고 제작자가 밝힘.
 
-## 내가 재 본 결과
-측정 후 추가 예정
-
 ## 쓰기 전에 꼭 볼 것
 caveman login 후 Auto를 켜면 요청·첨부 파일이 Caveman Cloud로 감.
 npx로 CLI를 깔았다면
@@ -128,9 +125,6 @@ AI: Claude Code
 ## 제작자 숫자
 스킬 없음 대비 코드량 -53%, 시간 -41%, 비용 -26%, 토큰 -45% (제작자 자체 벤치마크, 39개 작업 × 5회, Opus 5.5).
 
-## 내가 재 본 결과
-측정 후 추가 예정
-
 ## 쓰기 전에 꼭 볼 것
 설치는 GitHub DietrichGebert/ponytail 또는 npm @dietrichgebert/ponytail에서만.
 코드에 shortcut: 주석이 남을 수 있음.
@@ -182,9 +176,6 @@ graphify-out/graph.html로 지도 확인.
 
 ## 제작자 숫자
 README에 토큰 절감률은 없음. 코드 파일로 지도를 만들 땐 AI 크레딧 0.
-
-## 내가 재 본 결과
-측정 후 추가 예정
 
 ## 쓰기 전에 꼭 볼 것
 문서·PDF·이미지는 지금 쓰는 AI 모델로 보내짐(코드만 쓰려면 --code-only).

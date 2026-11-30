@@ -55,6 +55,11 @@ def read_part(text, path):
         raise ValueError(f"{path.name}: 양식의 소제목을 확인하세요: {unknown}")
     g["search_terms"] = ", ".join(tags(data.get("검색어")))
     g["body"] = body
+    personal_results = body.get("내가 재 본 결과", "")
+    g["sections"] = [
+        (index, name) for index, name in enumerate(HEADINGS, 1)
+        if name != "내가 재 본 결과" or personal_results not in ("", "측정 후 추가 예정")
+    ]
     steps = [name for name in ["설치","쓰는 법"] if body.get(name)]
     g["step_numbers"] = {name:i for i,name in enumerate(steps,1)}
     g["steps"] = len(steps)
@@ -162,7 +167,7 @@ def build():
             og = "share-archive.png"
         rendered = template.render(
             site=site, guides=guides, mode=mode, title=title, desc=desc, g=g,
-            origin=origin, canonical=origin+"/"+(route+"/" if route else ""), og=og, headings=HEADINGS,
+            origin=origin, canonical=origin+"/"+(route+"/" if route else ""), og=og,
             analytics=site["analytics_token"] if not args.offline and origin.startswith("https:") else "",
             ai_counts=ai_counts, topic_counts=sorted(counts["topic"].items()), link=link,
             asset=lambda name:os.path.relpath(out/"assets"/name,folder),

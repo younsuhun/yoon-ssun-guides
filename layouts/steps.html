@@ -1,6 +1,6 @@
 <details class="prompt"><summary>설치부터 검증까지 AI에게 맡기기</summary><div><button class="copy" data-copy>복사</button></div><pre>{{ g.prompt }}</pre></details>
-{% for name in headings %}<section id="{{ prefix }}s{{ loop.index }}" class="section {{ 'warn' if loop.index==8 else '' }}"><h2>{{ name }}</h2>
-{% if loop.index==1 %}<p>{{ g.problem }}</p>
-{% elif loop.index==2 %}<div class="diagram"><figure>{{ d.icon(g.kind,false) if g.kind else '' }}<figcaption>{{ g.before }}</figcaption></figure><b>→</b><figure>{{ d.icon(g.kind,true) if g.kind else '' }}<figcaption>{{ g.after }}</figcaption></figure></div>{% if g.term %}<aside><b>용어</b>　{{ g.term }}</aside>{% endif %}
-{% elif loop.index==9 %}<a class="source" href="{{ g.source }}">{{ g.source }} ↗</a>
-{% else %}{% if loop.index in [3,4] and g.body.get(name) %}<small class="steplabel">STEP {{ g.step_numbers[name] }}{% if g.times.get(name) %} · {{ g.times[name] }}{% endif %}</small>{% endif %}{% if loop.index==6 %}<b class="measure">제작자 측정</b>{% endif %}{{ render_body(g.body.get(name,'')) }}{% endif %}</section>{% endfor %}
+{% for number, name in g.sections %}<section id="{{ prefix }}s{{ number }}" class="section {{ 'warn' if number==8 else '' }}"><h2>{{ name }}</h2>
+{% if number==1 %}<p>{{ g.problem }}</p>
+{% elif number==2 %}<div class="diagram"><figure>{{ d.icon(g.kind,false) if g.kind else '' }}<figcaption>{{ g.before }}</figcaption></figure><b>→</b><figure>{{ d.icon(g.kind,true) if g.kind else '' }}<figcaption>{{ g.after }}</figcaption></figure></div>{% if g.term %}<aside><b>용어</b>　{{ g.term }}</aside>{% endif %}
+{% elif number==9 %}<a class="source" href="{{ g.source }}">{{ g.source }} ↗</a>
+{% else %}{% if number in [3,4] and g.body.get(name) %}<small class="steplabel">STEP {{ g.step_numbers[name] }}{% if g.times.get(name) %} · {{ g.times[name] }}{% endif %}</small>{% endif %}{% if number==6 %}<b class="measure">제작자 측정</b>{% endif %}{{ render_body(g.body.get(name,'')) }}{% endif %}</section>{% endfor %}
