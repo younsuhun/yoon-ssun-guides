@@ -1,0 +1,55 @@
+{% import 'diagram.html' as d %}
+{% macro card(g) -%}
+<a class="card" href="{{ link('guides/'+g.slug) }}" data-ai='{{ g.ai|tojson }}' data-topic='{{ g.topic|tojson }}' data-search="{{ g.keywords }}" >
+<div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div>
+<h3>{{ g.title }}</h3><p>{{ g.problem }}<br>{{ g.solution }}</p>
+<footer><span>{% if g.read %}읽는 시간 {{ g.read }} · {% endif %}{{ g.steps }} STEP</span><b>글 읽기 <span aria-hidden="true">→</span></b></footer></a>
+{%- endmacro %}
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}{% if title != site.title %} · {{ site.title }}{% endif %}</title><meta name="description" content="{{ desc }}">
+<meta property="og:site_name" content="{{ site.title }}"><meta property="og:type" content="{{ 'article' if mode=='guide' else 'website' }}"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:image" content="{{ origin }}/assets/{{ og }}"><meta property="og:url" content="{{ canonical }}"><link rel="canonical" href="{{ canonical }}">
+<link rel="stylesheet" href="{{ asset('style.css') }}"><script defer src="{{ asset('site.js') }}"></script>
+{% if analytics %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{ {"token":analytics}|tojson }}'></script>{% endif %}</head>
+<body><header class="top"><div class="wrap"><a class="brand" href="{{ link('') }}" aria-label="{{ site.title }} 홈"><span class="book" aria-hidden="true"></span>{{ site.title }}</a><nav><a href="{{ link('guides') }}">가이드</a>{% if site.instagram %}<a href="{{ site.instagram }}">인스타그램 ↗</a>{% endif %}</nav></div></header>
+<main class="wrap{% if mode=='guide' %} reading-layout{% endif %}">
+{% if mode=='home' %}
+<section class="hero" aria-labelledby="welcome-title">
+<h1 id="welcome-title">{% set lines = site.headline.split(', ', 1) %}{{ lines[0] }}{% if lines|length > 1 %},<br>{{ lines[1] }}{% endif %}</h1>
+<figure class="portrait"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진" fetchpriority="high"></figure>
+<div class="intro"><p>{{ site.subline }}</p></div>
+<a class="cta" href="#archive">{{ site.button }} <span aria-hidden="true">↓</span></a>
+</section>
+{% endif %}
+{% if mode in ['home','list'] %}
+<section id="archive"><div class="heading"><h{{ '1' if mode=='list' else '2' }}>가이드 목록</h{{ '1' if mode=='list' else '2' }}></div>
+<div class="filters">
+<label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="가이드 검색" placeholder="제목, 도구, 주제로 검색"></label>
+{% for kind,label,values in [('ai','도구',ai_counts),('topic','주제',topic_counts)] %}<div class="filter" role="group" aria-label="{{ label }} 필터"><strong>{{ label }}</strong><div>{% for value,n in [('',guides|length)]+values %}<button data-filter="{{ kind }}" data-value="{{ value }}" aria-pressed="{{ 'false' if value else 'true' }}">{{ value or '전체' }} <em>{{ n }}</em></button>{% endfor %}</div></div>{% endfor %}</div>
+<div class="results"><strong aria-live="polite"><span id="total">{{ guides|length }}</span>편</strong><button id="reset">↺ 필터 초기화</button></div>
+<div class="grid" id="cards">{% for g in guides %}{{ card(g) }}{% endfor %}</div><p id="empty" hidden>조건에 맞는 가이드가 없어요. 검색어나 필터를 바꿔 보세요.</p></section>
+{% else %}
+{% set chapters = g.tools or [g] %}
+{% set installs = chapters|selectattr("body.설치")|list %}
+<aside class="reading-nav">
+<details class="contents" open><summary>이 글의 목차</summary><nav aria-label="이 글의 목차">
+{% if installs %}<a class="toc-start" href="#quick-install">빠른 설치</a>{% endif %}
+{% for chapter in chapters %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
+{% if g.tools %}<details class="toc-group"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }}</summary>{% endif %}
+<ul>{% for name in headings %}<li><a href="#{{ prefix }}s{{ loop.index }}">{{ name }}</a></li>{% endfor %}</ul>
+{% if g.tools %}</details>{% endif %}{% endfor %}
+</nav></details></aside>
+<article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date %}<small>업데이트 {{ g.date }}</small>{% endif %}
+{% if installs %}
+<section id="quick-install" class="quick-install"><h2>빠른 설치</h2>
+{% if g.tools %}<p>지금 겪는 문제를 골라 명령어를 한 줄씩 복사하세요.</p>{% endif %}
+{% for chapter in installs %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
+{% if g.tools %}<details class="install-option" name="install-choice"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }} <span>· {{ chapter.problem }}</span></summary>{% endif %}
+<div class="install-body">{{ render_body(chapter.body['설치']) }}<div class="install-links"><a href="#{{ prefix }}s8">사용 전 주의</a><a href="{{ chapter.source }}">공식 출처 ↗</a><a href="#{{ prefix }}s4">설치 후 쓰는 법 ↓</a></div></div>
+{% if g.tools %}</details>{% endif %}{% endfor %}</section>
+{% endif %}
+{% if g.tools %}
+<section class="warn"><h2>공통 주의</h2>{{ render_body(g.body.get('공통 주의','')) }}</section>
+{% for tool in g.tools %}<section class="tool-chapter" id="{{ tool.slug }}"><h2>{{ tool.title }}</h2><p class="summary">{{ tool.solution }}</p>{% with g=tool, prefix=tool.slug+'-' %}{% include 'steps.html' %}{% endwith %}</section>{% endfor %}
+{% else %}{% with prefix='' %}{% include 'steps.html' %}{% endwith %}{% endif %}
+{% if related %}<h2>다른 가이드</h2><div class="related">{% for other in related %}{{ card(other) }}{% endfor %}</div>{% endif %}</article>
+{% endif %}</main><footer class="bottom wrap">{{ site.title }}</footer></body></html>
