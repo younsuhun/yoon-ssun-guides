@@ -50,14 +50,14 @@ def read_part(text, path):
         raise ValueError(f"{path.name}: 공식 자료의 https 주소를 입력하세요.")
     parts = re.split(r"^## (.+?)\s*$", front[2], flags=re.M)
     body = {name: text.strip() for name, text in zip(parts[1::2], parts[2::2])}
-    unknown = set(body) - set(HEADINGS + ["공통 주의"])
+    unknown = set(body) - set(HEADINGS + ["공통 주의", "원리가 뭐냐면요?"])
     if unknown:
         raise ValueError(f"{path.name}: 양식의 소제목을 확인하세요: {unknown}")
     g["search_terms"] = ", ".join(tags(data.get("검색어")))
     g["body"] = body
     personal_results = body.get("내가 재 본 결과", "")
     g["sections"] = [
-        (index, name) for index, name in enumerate(HEADINGS, 1)
+        (index, "원리가 뭐냐면요?" if index == 2 and "원리가 뭐냐면요?" in body else name) for index, name in enumerate(HEADINGS, 1)
         if name != "내가 재 본 결과" or personal_results not in ("", "측정 후 추가 예정")
     ]
     steps = [name for name in ["설치","쓰는 법"] if body.get(name)]
