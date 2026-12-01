@@ -5,14 +5,30 @@ AI: Claude Code
 주제: 토큰 절약
 검색어: 케이브맨, 케이브 맨, 포니테일, 그래피파이, 그래피파이랩스
 문제: 긴 답변, 길어진 코드, 반복해서 읽는 파일
-해결: 토큰을 쓰는 상황에 맞춰 도구를 골라 설치하고 사용해 보세요.
-업데이트:
+해결: 클로드 코드 토큰이 금방 닳는다면, 어디서 아낄 수 있을까요? 답이 너무 길면 Caveman, 코드가 길어지면 Ponytail, 같은 파일을 자꾸 다시 읽으면 Graphify부터 보세요.
+묶음설치프롬프트: |
+  클로드 코드에서 토큰을 아끼려고 Caveman, Ponytail, Graphify를 설치하고 싶어. 나는 터미널이 익숙하지 않아. 먼저 지금 환경에서 명령을 직접 실행할 수 있는지 확인해 줘.
+
+  이미 설치된 도구는 건너뛰고, 아래 공식 출처와 현재 설치 안내를 확인한 다음 하나씩 설치해 줘.
+
+  1. Caveman — https://github.com/JuliusBrussee/caveman
+  2. Ponytail — https://github.com/DietrichGebert/ponytail
+  3. Graphify — https://github.com/Graphify-Labs/graphify
+
+  Graphify는 먼저 Python 버전과 uv 또는 pipx 설치 여부를 확인해 줘. 준비물이 부족하면 무엇이 필요한지 쉽게 설명하고, 추가 설치 전에 나에게 물어봐.
+
+  이번에는 설치와 설치 여부 확인까지만 해 줘. 클라우드 연결, 파일 전송, 프로젝트 지도 생성은 내가 나중에 선택할게.
+
+  명령을 직접 실행할 수 없는 단계에서는 내가 어느 창에 무엇을 입력해야 하는지 한 줄씩 알려줘. 내 실행 결과를 보기 전에는 성공으로 표시하지 마.
+
+  마지막에는 도구별로 ‘이미 설치됨 / 설치 완료 / 추가 작업 필요’ 중 하나를 표시하고, 추가 작업이 있으면 내가 다음에 할 일 한 가지만 알려줘.
+업데이트: 2026-12-01
 읽는시간:
 ---
 ## 공통 주의
 명령어는 한 줄씩 보내기
 데스크톱 앱에서 /plugin을 치면 플러그인 창만 열림 → 맥 터미널에서 앞에 claude를 붙여서
-앱 플러그인 검색에 이름만 같은 가짜가 있으니 출처(깃허브 주소) 확인
+이름이 비슷한 도구가 보이면 설치 전에 공식 GitHub 주소를 확인해 주세요.
 
 # 도구별 안내
 ---
@@ -33,7 +49,7 @@ AI: Claude Code
 용어: 토큰은 AI가 읽고 쓰는 텍스트를 나누어 세는 단위입니다.
 ---
 ## 설치
-맥 터미널에서 한 줄씩 실행하세요.
+맥에서 ⌘ + 스페이스를 누르고 ‘터미널’을 검색해서 열어주세요. 첫 줄을 보내고 끝나면 다음 줄을 보내세요.
 ```
 claude plugin marketplace add JuliusBrussee/caveman
 claude plugin install caveman@caveman
@@ -63,7 +79,7 @@ stop caveman
 --- | --- | ---
 앱 입력창에서 오류 | 두 줄을 한 번에 넣음 | 맥 터미널에서 한 줄씩 보내기
 터미널에서 zsh 오류 | 맥 터미널에 /plugin만 입력함 | 설치에 적힌 대로 앞에 claude 붙이기
-앱 검색에 같은 이름이 나옴 | 제공된 기록에서 akramsystems, petrovicistefan 2개 발견 | 공식 GitHub 주소 JuliusBrussee/caveman과 대조하기
+앱 검색에 같은 이름이 나옴 | 이름만으로는 제작자를 구분하기 어려움 | 공식 GitHub 주소 JuliusBrussee/caveman과 대조하기
 
 ## 제작자 숫자
 개발 질문 10개 출력 토큰 6,983 → /caveman 4,119 → /ultracave 2,693 (재측정 안 된 수치).
@@ -95,7 +111,7 @@ AI: Claude Code
 용어: 벤치마크는 정해 둔 작업을 수행해 결과를 비교하는 시험입니다.
 ---
 ## 설치
-클로드 코드 입력창에 한 줄씩 보내세요. 앱에서 안 되면 맥 터미널에서 앞에 claude를 붙이세요.
+이번엔 평소 클로드 코드에 부탁을 쓰던 대화창에 한 줄씩 보내주세요. 앱에서 안 되면 맥 터미널에서 앞에 claude를 붙이세요.
 ```
 /plugin marketplace add DietrichGebert/ponytail
 /plugin install ponytail@ponytail
@@ -160,7 +176,7 @@ graphify install
 ```
 /graphify .
 ```
-graphify-out/graph.html로 지도 확인.
+프로젝트의 graphify-out 폴더에서 graph.html을 열어보세요. 점과 선으로 연결된 지도가 보이면 첫 단계는 끝이에요.
 질문하기
 ```
 /graphify query "질문"

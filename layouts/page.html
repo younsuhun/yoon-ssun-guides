@@ -32,6 +32,7 @@
 {% set installs = chapters|selectattr("body.설치")|list %}
 <aside class="reading-nav">
 <details class="contents" open><summary>이 글의 목차</summary><nav aria-label="이 글의 목차">
+{% if g.bundle_prompt %}<a class="toc-start" href="#install-together">세 도구 한 번에 설치 요청하기</a>{% endif %}
 {% if installs %}<a class="toc-start" href="#quick-install">빠른 설치</a>{% endif %}
 {% for chapter in chapters %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
 {% if g.tools %}<details class="toc-group"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }}</summary>{% endif %}
@@ -39,8 +40,16 @@
 {% if g.tools %}</details>{% endif %}{% endfor %}
 </nav></details></aside>
 <article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date %}<small>업데이트 {{ g.date }}</small>{% endif %}
+{% if g.bundle_prompt %}
+<section id="install-together" class="quick-install prompt">
+<h2>세 도구 한 번에 설치 요청하기</h2>
+<p>세 개 다 써보고 싶은데 어디에 뭘 입력할지 모르겠다면, 맥에서 평소 작업하는 폴더를 열고 클로드 코드 대화창에 아래 프롬프트를 한 번만 붙여 넣어주세요. 실행 승인이 뜨면 어떤 도구를 설치하는지 확인하고 눌러주세요.</p>
+<button type="button" class="copy" data-copy>설치 프롬프트 복사</button>
+<details><summary>복사할 프롬프트 읽기</summary><pre>{{ g.bundle_prompt|trim }}</pre></details>
+</section>
+{% endif %}
 {% if installs %}
-<section id="quick-install" class="quick-install"><h2>빠른 설치</h2>
+<section id="quick-install" class="quick-install"><h2>{{ '하나만 써보고 싶다면?' if g.bundle_prompt else '빠른 설치' }}</h2>
 {% if g.tools %}<p>지금 겪는 문제를 골라 명령어를 한 줄씩 복사하세요.</p>{% endif %}
 {% for chapter in installs %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
 {% if g.tools %}<details class="install-option" name="install-choice"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }} <span>· {{ chapter.problem }}</span></summary>{% endif %}

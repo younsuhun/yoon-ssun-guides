@@ -16,7 +16,7 @@ HEADINGS = ["이런 문제라면", "원리 그림", "설치", "쓰는 법", "막
             "제작자 숫자", "내가 재 본 결과", "쓰기 전에 꼭 볼 것", "공식 자료 링크"]
 FIELDS = {"slug":"주소", "title":"제목", "ai":"AI", "topic":"주제", "problem":"문제",
           "solution":"해결", "date":"업데이트", "read":"읽는시간", "source":"공식", "kind":"원리",
-          "before":"원리전", "after":"원리후", "term":"용어"}
+          "before":"원리전", "after":"원리후", "term":"용어", "bundle_prompt":"묶음설치프롬프트"}
 LEGACY_LINKS = {"caveman", "ponytail", "graphify"}
 
 

@@ -48,12 +48,15 @@ if (search) {
 }
 
 for (const b of document.querySelectorAll('[data-copy]')) {
+  const label = b.textContent;
   b.addEventListener('click', async () => {
     const target = b.closest('.cmd,.prompt').querySelector('code,pre');
     try {
       await navigator.clipboard.writeText(target.textContent);
       b.textContent = '복사됨';
     } catch {
+      const details = target.closest('details');
+      if (details) details.open = true;
       const sel = window.getSelection();
       const range = document.createRange();
       range.selectNodeContents(target);
@@ -61,7 +64,7 @@ for (const b of document.querySelectorAll('[data-copy]')) {
       sel.addRange(range);
       b.textContent = '선택됨 · 길게 눌러 복사';
     }
-    setTimeout(() => {b.textContent = '복사'}, 2400);
+    setTimeout(() => {b.textContent = label}, 2400);
   });
 }
 
