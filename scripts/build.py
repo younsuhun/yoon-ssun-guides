@@ -114,7 +114,7 @@ def render_body(text):
             html.append('<div class="scroll"><table><thead><tr><th>증상</th><th>원인</th><th>해결</th>'
                         '</tr></thead><tbody>'+"".join(rows)+"</tbody></table></div>")
         elif line.strip():
-            html.append("<p>"+escape(line)+"</p>")
+            html.append("<p>"+re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escape(line))+"</p>")
     return Markup("\n".join(html))
 
 

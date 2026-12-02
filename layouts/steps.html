@@ -1,5 +1,5 @@
 <details class="prompt"><summary>설치부터 검증까지 AI에게 맡기기</summary><div><button class="copy" data-copy>복사</button></div><pre>{{ g.prompt }}</pre></details>
-{% for number, name in g.sections %}<section id="{{ prefix }}s{{ number }}" class="section {{ 'warn' if number==8 else '' }}"><h2>{{ name }}</h2>
+{% for number, name in g.sections if not (grouped and number==8) %}<section id="{{ prefix }}s{{ number }}" class="section {{ 'warn' if number==8 else '' }}"><h2>{{ name }}</h2>
 {% if number==1 %}<p>{{ g.problem }}</p>
 {% elif number==2 %}{% if g.body.get(name) %}{{ render_body(g.body[name]) }}{% else %}<div class="diagram"><figure>{{ d.icon(g.kind,false) if g.kind else '' }}<figcaption>{{ g.before }}</figcaption></figure><b>→</b><figure>{{ d.icon(g.kind,true) if g.kind else '' }}<figcaption>{{ g.after }}</figcaption></figure></div>{% endif %}{% if g.term %}<aside><b>용어</b>　{{ g.term }}</aside>{% endif %}
 {% elif number==9 %}<a class="source" href="{{ g.source }}">{{ g.source }} ↗</a>
