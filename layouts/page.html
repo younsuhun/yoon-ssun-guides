@@ -40,7 +40,7 @@
 <ul>{% for number, name in chapter.sections if not (g.tools and number==8) %}<li><a href="#{{ prefix }}s{{ number }}">{{ name }}</a></li>{% endfor %}</ul>
 {% if g.tools %}</details>{% endif %}{% endfor %}
 </nav></details></aside>
-<article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date %}<small>업데이트 {{ g.date }}</small>{% endif %}
+<article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date and g.show_date %}<small>업데이트 {{ g.date }}</small>{% endif %}
 {% if g.html_sections %}
 {% for number, name in g.sections %}<section class="section" id="s{{ number }}"><h2>{{ name }}</h2>{{ g.body[name]|safe }}</section>{% endfor %}
 {% else %}
