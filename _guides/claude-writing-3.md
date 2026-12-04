@@ -15,7 +15,7 @@ AI: Claude, Claude Code
 ## 클로드 코드에 붙여넣어 세 스킬 설치하기
 <p>저는 클로드 코드에 맡겨 세 플러그인을 GitHub에서 한 번에 내려받았어요.</p>
 <p><strong>준비물</strong> · 클로드 코드에 로그인한 맥, 클로드 Pro 이상 유료 플랜. 휴대폰에서 보고 있다면 설치할 때 이 페이지를 맥에서 열어 주세요.</p>
-<p>맥에서 클로드 코드를 여세요. 아래 여섯 줄을 복사해 <strong>클로드 코드 입력창</strong>에 붙여넣으세요. 한 줄만 실행되면 나머지 명령을 위에서부터 한 줄씩 보내세요.</p>
+<p>맥에서 클로드 코드를 여세요. 이미 설치했다면 아래 ‘설치 확인’으로 넘어가세요. 처음 설치한다면 여섯 줄을 복사해 <strong>클로드 코드 입력창</strong>에 붙여넣으세요. 한 줄만 실행되면 나머지 명령을 위에서부터 한 줄씩 보내세요.</p>
 <div class="cmd"><code>/plugin marketplace add mattpocock/skills
 
 /plugin install mattpocock-skills@mattpocock
@@ -27,7 +27,7 @@ AI: Claude, Claude Code
 /plugin marketplace add daleseo/korean-skills
 
 /plugin install korean-skills@korean-skills</code><button class="copy" type="button" data-copy>설치 명령 6줄 복사</button></div>
-<p><strong>설치 확인</strong> · 같은 폴더에서 클로드 코드를 다시 여세요. <code>/plugin</code>을 입력하고 <strong>Installed</strong> 탭을 보세요. <code>mattpocock-skills</code>, <code>humanize-korean</code>, <code>korean-skills</code>가 모두 켜져 있으면 준비됐어요. 이미 설치한 분은 여기서 상태만 확인하세요.</p>
+<p><strong>설치 확인</strong> · 같은 폴더에서 클로드 코드를 다시 여세요. <code>/plugin</code>을 입력하고 <strong>Installed</strong> 탭을 보세요. <code>mattpocock-skills</code>, <code>humanize-korean</code>, <code>korean-skills</code>가 모두 켜져 있으면 준비됐어요.</p>
 <p>영상 속 이름 → 공식 이름 · 그릴미 = grill-me · 아임낫AI = im-not-ai의 humanize-korean · 코리안 스킬즈 맞춤법 검사기 = korean-skills의 grammar-checker</p>
 
 ## 글감만 있다면 · grill-me로 첫 문장 꺼내기
