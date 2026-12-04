@@ -40,6 +40,7 @@ def read_part(text, path):
         raise ValueError(f"{path.name}: 파일 맨 위 설정을 --- 두 줄 사이에 넣으세요.")
     data = yaml.safe_load(front[1])
     g = {key: str(data.get(name) or "") for key, name in FIELDS.items()}
+    g["show_date"] = data.get("상단날짜표시", True)
     g["ai"] = tags(data.get("AI"), ai=True)
     g["topic"] = tags(data.get("주제"))
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", g["slug"]):
