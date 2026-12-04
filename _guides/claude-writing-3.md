@@ -13,22 +13,24 @@ AI: Claude, Claude Code
 단계수: 2
 ---
 ## 어디에서 글을 쓰세요?
-<p><a class="cta" href="#s2">A · 일반 클로드 채팅에서 써요</a></p>
-<p><a class="cta" href="#s3">B · 클로드 코드에서 써요</a></p>
+<nav class="writing-routes" aria-label="설치할 환경"><a href="#s2">A · 일반 클로드 채팅 <span aria-hidden="true">→</span></a><a href="#s3">B · 클로드 코드 <span aria-hidden="true">→</span></a></nav>
 <p>설치는 컴퓨터에서 진행해요. 세 스킬이 이미 준비돼 있다면 <a href="#s4">글감으로 첫 질문 받기</a>로 가세요.</p>
 
 ## A. 클로드 웹에서 설치하기
-<p>컴퓨터에서 아래 ZIP 세 개를 내려받으세요. 압축은 그대로 두세요.</p>
-<p><a class="cta" href="../../assets/claude-writing-skills/grilling.zip" download>grilling.zip 받기</a></p>
-<p><a class="cta" href="../../assets/claude-writing-skills/humanize-scan.zip" download>humanize-scan.zip 받기</a></p>
-<p><a class="cta" href="../../assets/claude-writing-skills/grammar-checker.zip" download>grammar-checker.zip 받기</a></p>
+<p>컴퓨터에서 ZIP 세 개를 받으세요. 압축은 풀지 마세요.</p>
+<ul class="writing-files">
+<li><a href="../../assets/claude-writing-skills/grilling.zip" download><span><strong>글감 인터뷰</strong><small>grilling.zip</small></span><span class="file-action">받기 ↓</span></a></li>
+<li><a href="../../assets/claude-writing-skills/humanize-scan.zip" download><span><strong>AI 말투 점검</strong><small>humanize-scan.zip</small></span><span class="file-action">받기 ↓</span></a></li>
+<li><a href="../../assets/claude-writing-skills/grammar-checker.zip" download><span><strong>맞춤법 교정</strong><small>grammar-checker.zip</small></span><span class="file-action">받기 ↓</span></a></li>
+</ul>
+<h3>클로드 웹에 업로드하기</h3>
 <ol>
 <li>브라우저에서 <a href="https://claude.ai/plugins">클로드의 플러그인 페이지</a>를 여세요.</li>
 <li><strong>추가 → 플러그인 업로드</strong>를 누르세요.</li>
 <li>내려받은 ZIP 세 개를 파일 선택 칸에 함께 끌어다 놓으세요.</li>
 <li><strong>업로드</strong>를 누르세요.</li>
 </ol>
-<p><strong>설치 확인</strong> · <strong>내 플러그인</strong> 목록에 <strong>Grilling</strong>, <strong>Humanize scan</strong>, <strong>Grammar checker</strong>가 보이면 등록됐어요. <a href="#s4">첫 글감으로 써보기</a>로 넘어가세요.</p>
+<aside class="writing-check"><strong>설치 확인</strong><p>내 플러그인에 Grilling, Humanize scan, Grammar checker가 보이면 등록됐어요.</p><a href="#s4">첫 글감으로 써보기 →</a></aside>
 <details class="install-option"><summary>클로드에 GitHub 원본을 받아 달라고 하려면</summary>
 <p>웹에서 새 채팅을 열고 아래 요청을 보내세요. 저장 버튼이나 ZIP 파일이 나오지 않으면 위의 다운로드 버튼으로 받으세요.</p>
 <div class="cmd"><code>아래 세 스킬을 GitHub에서 내려받아 내 클로드 채팅에 각각 저장할 수 있는 스킬 파일로 만들어 줘. 원본 파일 내용과 폴더 구조는 그대로 유지해 줘.
@@ -47,21 +49,25 @@ https://github.com/DaleSeo/korean-skills/tree/main/skills/grammar-checker
 </details>
 
 ## B. 클로드 코드에서 설치하기
-<p>아래는 맥에서 진행한 방법이에요. 이미 설치했다면 아래 ‘설치 확인’으로 넘어가세요. 처음이라면 클로드 코드를 열고 <strong>클로드 코드 대화 입력창</strong>에 아래 명령을 위에서부터 한 줄씩 붙여넣으세요. 한 줄을 보낼 때마다 엔터를 누르세요.</p>
+<p>맥에서 진행한 방법이에요. 이미 설치했다면 <a href="#writing-code-check">설치 확인</a>으로 가세요.</p>
+<p><strong>클로드 코드 대화 입력창</strong>에 아래 명령을 한 줄씩 붙여넣으세요. 한 줄을 넣을 때마다 엔터를 누르세요.</p>
+<h3>grill-me</h3>
 <div class="cmd"><code>/plugin marketplace add mattpocock/skills</code><button class="copy" type="button" data-copy>복사</button></div>
 <div class="cmd"><code>/plugin install mattpocock-skills@mattpocock</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>humanize-korean</h3>
 <div class="cmd"><code>/plugin marketplace add epoko77-ai/im-not-ai</code><button class="copy" type="button" data-copy>복사</button></div>
 <div class="cmd"><code>/plugin install humanize-korean@im-not-ai</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>grammar-checker</h3>
 <div class="cmd"><code>/plugin marketplace add daleseo/korean-skills</code><button class="copy" type="button" data-copy>복사</button></div>
 <div class="cmd"><code>/plugin install korean-skills@korean-skills</code><button class="copy" type="button" data-copy>복사</button></div>
 <p>설치가 끝나면 같은 폴더에서 클로드 코드를 다시 여세요.</p>
-<p><strong>설치 확인</strong> · 이미 설치한 분은 여기부터 보세요. 대화 입력창에 <code>/plugin</code>을 입력하고 <strong>Installed</strong> 탭을 여세요. <code>mattpocock-skills</code>, <code>humanize-korean</code>, <code>korean-skills</code>가 모두 켜져 있으면 준비됐어요.</p>
+<aside class="writing-check" id="writing-code-check"><strong>설치 확인</strong><p>입력창에 <code>/plugin</code>을 입력하고 <strong>Installed</strong> 탭을 여세요. 아래 세 항목이 모두 켜져 있으면 준비됐어요.</p><ul><li>mattpocock-skills</li><li>humanize-korean</li><li>korean-skills</li></ul></aside>
 
 ## ① 글감만 있을 때 · 내 얘기 꺼내기
 <p>영상 속 ‘그릴미’예요. 채팅에서는 <code>grilling</code>을 부르고, 클로드 코드에서는 <code>/grill-me</code>로 시작해요. 대괄호 안에 오늘 쓰고 싶은 글감을 한 줄 넣으세요.</p>
-<p><strong>A · 클로드 채팅</strong></p>
+<h3>A · 클로드 채팅</h3>
 <div class="cmd"><code>grilling 스킬로 [글감 한 줄]에 대해 나를 인터뷰해 줘</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>B · 클로드 코드</strong></p>
+<h3>B · 클로드 코드</h3>
 <div class="cmd"><code>/grill-me [내 글감 한 줄]로 짧은 글을 쓰고 싶어. 나를 인터뷰해 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 <p>클로드가 지금 물을 수 있는 질문을 묶어서 보내고, 질문마다 추천 답을 제시해요. 내가 본 장면이나 직접 한 선택을 답하세요.</p>
 <p>쓸 이야기가 모이면 같은 대화에 <strong>“지금까지 내가 한 말로 초안 써 줘”</strong>라고 보내세요. 이 초안을 복사해서 ②에 넣어요.</p>
@@ -69,33 +75,36 @@ https://github.com/DaleSeo/korean-skills/tree/main/skills/grammar-checker
 
 ## ② 초안이 있을 때 · AI 말투 다듬기
 <p>영상 속 ‘아임낫AI’예요. 대괄호 자리에 방금 만든 초안이나 따로 써 둔 글을 넣으세요.</p>
-<p><strong>A · 클로드 채팅</strong>에서 쓰는 <code>humanize-scan</code>은 6개 패턴을 살펴봐요. 손볼 곳이 많으면 먼저 표와 고친 문장 예시를 보여 줘요.</p>
+<h3>A · 클로드 채팅</h3>
+<p><code>humanize-scan</code>은 6개 패턴을 살펴봐요. 손볼 곳이 많으면 먼저 표와 고친 문장 예시를 보여 줘요.</p>
 <div class="cmd"><code>humanize-scan 스킬로 이 글 AI 티 빼 줘
 [글 붙여넣기]</code><button class="copy" type="button" data-copy>복사</button></div>
 <p>표와 예시만 받았다면 “방금 고친 부분을 반영한 글 전체를 보여 줘”라고 보내세요. 그 글을 ③에서 교정해요.</p>
-<p><strong>B · 클로드 코드</strong>의 <code>humanize-korean</code>은 제작자가 정리한 85개 패턴을 기준으로 글 전체를 다듬어요.</p>
+<h3>B · 클로드 코드</h3>
+<p><code>humanize-korean</code>은 제작자가 정리한 85개 패턴을 기준으로 글 전체를 다듬어요.</p>
 <div class="cmd"><code>/humanize-korean 내가 한 말, 숫자, 순서는 살려 줘.
 [글 붙여넣기]</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>B의 humanize-korean으로 고친 예시</strong> · 설명용으로 만든 케이크 가게 공지를 클로드 코드에서 돌린 결과예요.</p>
-<p><strong>전</strong> 저희 가게는 고객 여러분의 편의성 향상을 위해 케이크 픽업 절차를 개선하는 작업을 진행했습니다. (…) 이에 따라 예약표의 위치를 계산대 옆으로 변경하는 조치를 취하였습니다. 결론적으로, 이번 개선은 단순한 위치 변경을 넘어 고객 만족도를 높이는 중요한 첫걸음이 될 것입니다.</p>
-<p><strong>후</strong> 저희 가게가 고객 여러분의 편의를 위해 케이크 픽업 절차를 개선했습니다. (…) 그래서 예약표 위치를 계산대 옆으로 옮겼습니다. 이번 개선은 위치를 바꾼 데서 그치지 않고 고객 만족도를 높이는 첫걸음이 될 것입니다.</p>
+<h3>케이크 가게 공지 전후 비교</h3>
+<p>설명용으로 만든 공지를 클로드 코드의 <code>humanize-korean</code>으로 다듬은 결과예요.</p>
+<dl class="writing-example"><div><dt>고치기 전</dt><dd>저희 가게는 고객 여러분의 편의성 향상을 위해 케이크 픽업 절차를 개선하는 작업을 진행했습니다. (…) 이에 따라 예약표의 위치를 계산대 옆으로 변경하는 조치를 취하였습니다. 결론적으로, 이번 개선은 단순한 위치 변경을 넘어 고객 만족도를 높이는 중요한 첫걸음이 될 것입니다.</dd></div><div><dt>고친 후</dt><dd>저희 가게가 고객 여러분의 편의를 위해 케이크 픽업 절차를 개선했습니다. (…) 그래서 예약표 위치를 계산대 옆으로 옮겼습니다. 이번 개선은 위치를 바꾼 데서 그치지 않고 고객 만족도를 높이는 첫걸음이 될 것입니다.</dd></div></dl>
 <p>‘변경하는 조치를 취하였습니다’가 ‘옮겼습니다’로 줄었어요. 마지막 문장의 ‘첫걸음’은 남았어요. 내 말투에 맞는지 한 번 읽어 보세요.</p>
 
 ## ③ 올리기 직전 · 맞춤법 확인하기
 <p>영상 속 ‘코리안 스킬즈 맞춤법 검사기’예요. <code>grammar-checker</code>에 게시할 글을 넣으면 맞춤법, 띄어쓰기, 문장부호를 살펴보고 확실한 오류와 권장 사항을 구분해 줘요.</p>
-<p><strong>A · 클로드 채팅</strong></p>
+<h3>A · 클로드 채팅</h3>
 <div class="cmd"><code>grammar-checker 스킬로 맞춤법 검사해 줘
 [글 붙여넣기]</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>B · 클로드 코드</strong></p>
+<h3>B · 클로드 코드</h3>
 <div class="cmd"><code>/korean-skills:grammar-checker 맞춤법, 띄어쓰기, 문장부호를 확인해 줘. 맨 아래에 최종본을 적어 줘.
 [글 붙여넣기]</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>케이크 픽업 안내문을 교정한 결과</strong></p>
-<p><strong>전</strong> 이제 이름은 한번만 말씀하시면 되요. 케이크 받으실때 기다리지 않으셔도 될꺼에요. 혹시 헷갈리시면 언제든지 물어봐주세요!!</p>
-<p><strong>후</strong> 이제 이름은 한 번만 말씀하시면 돼요. 케이크 받으실 때 기다리지 않으셔도 될 거예요. 혹시 헷갈리시면 언제든지 물어봐 주세요!</p>
+<h3>케이크 픽업 안내문 전후 비교</h3>
+<dl class="writing-example"><div><dt>고치기 전</dt><dd>이제 이름은 한번만 말씀하시면 되요. 케이크 받으실때 기다리지 않으셔도 될꺼에요. 혹시 헷갈리시면 언제든지 물어봐주세요!!</dd></div><div><dt>고친 후</dt><dd>이제 이름은 한 번만 말씀하시면 돼요. 케이크 받으실 때 기다리지 않으셔도 될 거예요. 혹시 헷갈리시면 언제든지 물어봐 주세요!</dd></div></dl>
 
 ## 스킬이 보이지 않을 때
-<p><strong>A · 클로드 채팅</strong>에서 평소처럼 답만 돌아오면 브라우저에서 <strong>플러그인 → 내 플러그인</strong>을 열고 해당 스킬이 목록에 있는지 확인하세요. 그런 다음 위의 A 요청문처럼 스킬 이름을 넣어 다시 보내세요.</p>
-<p><strong>B · 클로드 코드</strong>에서 설치한 명령이 보이지 않으면 같은 폴더에서 클로드 코드를 다시 여세요. <code>/plugin</code>의 <strong>Installed</strong> 탭에서 설치 상태를 확인할 수 있어요.</p>
+<h3>채팅에서 스킬이 작동하지 않을 때</h3>
+<p>브라우저에서 <strong>플러그인 → 내 플러그인</strong>을 열고 해당 스킬이 목록에 있는지 확인하세요. 그런 다음 위의 A 요청문처럼 스킬 이름을 넣어 다시 보내세요.</p>
+<h3>클로드 코드에서 명령이 보이지 않을 때</h3>
+<p>같은 폴더에서 클로드 코드를 다시 여세요. <code>/plugin</code>의 <strong>Installed</strong> 탭에서 설치 상태를 확인할 수 있어요.</p>
 
 ## 설치 없이 써보는 글쓰기 프롬프트
 <p>휴대폰에서 바로 글을 써보고 싶다면 아래에서 필요한 프롬프트를 하나 골라 일반 클로드 채팅창에 붙여넣으세요. 윤 쑨이 원본 지침을 짧게 줄인 버전이에요.</p>
@@ -168,8 +177,8 @@ https://github.com/DaleSeo/korean-skills/tree/main/skills/grammar-checker
 ## 출처
 <p>세 스킬 모두 MIT 라이선스예요. 원작자 표시를 지켜 함께 보내 드려요.</p>
 <ul>
-<li>grill-me / grilling (저장소: Skills For Real Engineers): Matt Pocock · <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
-<li>humanize-korean / humanize-scan (저장소: im-not-ai · Humanize KR — 한글 AI 티 제거기): epoko77-ai · <a href="https://github.com/epoko77-ai/im-not-ai">https://github.com/epoko77-ai/im-not-ai</a></li>
-<li>grammar-checker (저장소: korean-skills · 한국어 스킬): DaleSeo · <a href="https://github.com/DaleSeo/korean-skills">https://github.com/DaleSeo/korean-skills</a></li>
+<li><a href="https://github.com/mattpocock/skills">grill-me / grilling</a> · Matt Pocock</li>
+<li><a href="https://github.com/epoko77-ai/im-not-ai">humanize-korean / humanize-scan</a> · epoko77-ai</li>
+<li><a href="https://github.com/DaleSeo/korean-skills">grammar-checker</a> · DaleSeo</li>
 </ul>
 <p><a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">클로드 채팅에서 스킬 추가·관리하기</a> · <a href="https://code.claude.com/docs/en/plugins/install">클로드 코드에서 플러그인 설치하기</a></p>

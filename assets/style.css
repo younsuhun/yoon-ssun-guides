@@ -189,3 +189,61 @@ th { border-top: 1px solid var(--ink); }
  .reading-layout .back { margin-bottom: 8px; }
  .reading-layout section { scroll-margin-top: 62px; }
 }
+
+/* Claude writing guide */
+article:has(.writing-routes) .section {
+  margin-block: clamp(2.25rem, 5vw, 3.5rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+}
+article:has(.writing-routes) .section h2 {
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  line-height: 1.35;
+  margin-bottom: .85rem;
+}
+article:has(.writing-routes) .section h3 {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin: 1.5rem 0 .4rem;
+}
+article:has(.writing-routes) .section p { max-width: 39em; }
+.writing-routes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .5rem; }
+.writing-routes a, .writing-files a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .65rem .9rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.writing-routes a { background: var(--green); color: white; font-weight: 650; }
+.writing-routes a:hover { background: var(--accent); }
+.writing-files { list-style: none; padding: 0; margin: .8rem 0 1.3rem; border: 1px solid var(--line); border-radius: 8px; background: white; }
+.writing-files li + li { border-top: 1px solid var(--line); }
+.writing-files a:hover { background: var(--leaf); }
+.writing-files strong, .writing-files small { display: block; }
+.writing-files small { color: var(--quiet); font-size: .87rem; }
+.file-action { color: var(--green); font-weight: 650; white-space: nowrap; }
+article:has(.writing-routes) ol { padding-left: 1.55rem; }
+article:has(.writing-routes) ol li + li { margin-top: .45rem; }
+article:has(.writing-routes) .cmd { align-items: flex-start; border-radius: 6px; padding: .5rem .55rem .5rem .9rem; }
+article:has(.writing-routes) .cmd code { padding: .4rem 0; line-height: 1.65; }
+article:has(.writing-routes) .cmd .copy { min-height: 44px; min-width: 44px; }
+.section .writing-check {
+  border-left: 3px solid var(--green);
+  background: var(--leaf);
+  padding: .8rem 1rem;
+  margin: 1.2rem 0;
+  color: var(--ink);
+  font-size: 1rem;
+  scroll-margin-top: 4.5rem;
+}
+.writing-check > strong, .writing-example dt { font-weight: 700; color: var(--accent); }
+.section .writing-check p { margin: .2rem 0; }
+.writing-check ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.writing-example { margin: .75rem 0 1rem; }
+.writing-example > div { padding: .9rem 1rem; background: var(--note); border-radius: 6px; }
+.writing-example > div + div { margin-top: .5rem; background: var(--leaf); }
+.writing-example dt { font-size: .9rem; }
+.writing-example dd { margin: .3rem 0 0; max-width: 39em; }
