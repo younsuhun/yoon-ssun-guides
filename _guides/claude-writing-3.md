@@ -13,12 +13,24 @@ AI: Claude, Claude Code
 단계수: 2
 ---
 ## 어디에서 글을 쓰세요?
-<p><a class="cta" href="#s2">A · 클로드 웹이나 앱에서 써요</a></p>
+<p><a class="cta" href="#s2">A · 일반 클로드 채팅에서 써요</a></p>
 <p><a class="cta" href="#s3">B · 클로드 코드에서 써요</a></p>
 <p>설치는 컴퓨터에서 진행해요. 세 스킬이 이미 준비돼 있다면 <a href="#s4">글감으로 첫 질문 받기</a>로 가세요.</p>
 
-## A. 클로드 웹·데스크톱 앱에서 설치하기
-<p>클로드에서 새 채팅을 여세요. 아래 요청을 복사해 채팅창에 보내세요.</p>
+## A. 클로드 웹에서 설치하기
+<p>컴퓨터에서 아래 ZIP 세 개를 내려받으세요. 압축은 그대로 두세요.</p>
+<p><a class="cta" href="../../assets/claude-writing-skills/grilling.zip" download>grilling.zip 받기</a></p>
+<p><a class="cta" href="../../assets/claude-writing-skills/humanize-scan.zip" download>humanize-scan.zip 받기</a></p>
+<p><a class="cta" href="../../assets/claude-writing-skills/grammar-checker.zip" download>grammar-checker.zip 받기</a></p>
+<ol>
+<li>브라우저에서 <a href="https://claude.ai/plugins">클로드의 플러그인 페이지</a>를 여세요.</li>
+<li><strong>추가 → 플러그인 업로드</strong>를 누르세요.</li>
+<li>내려받은 ZIP 세 개를 파일 선택 칸에 함께 끌어다 놓으세요.</li>
+<li><strong>업로드</strong>를 누르세요.</li>
+</ol>
+<p><strong>설치 확인</strong> · <strong>내 플러그인</strong> 목록에 <strong>Grilling</strong>, <strong>Humanize scan</strong>, <strong>Grammar checker</strong>가 보이면 등록됐어요. <a href="#s4">첫 글감으로 써보기</a>로 넘어가세요.</p>
+<details class="install-option"><summary>클로드에 GitHub 원본을 받아 달라고 하려면</summary>
+<p>웹에서 새 채팅을 열고 아래 요청을 보내세요. 저장 버튼이나 ZIP 파일이 나오지 않으면 위의 다운로드 버튼으로 받으세요.</p>
 <div class="cmd"><code>아래 세 스킬을 GitHub에서 내려받아 내 클로드 채팅에 각각 저장할 수 있는 스킬 파일로 만들어 줘. 원본 파일 내용과 폴더 구조는 그대로 유지해 줘.
 
 1. grilling
@@ -32,8 +44,7 @@ https://github.com/DaleSeo/korean-skills/tree/main/skills/grammar-checker
 각 스킬 폴더에 해당 저장소의 LICENSE 원문을 함께 넣어 줘.
 세 스킬을 하나씩 저장할 수 있게 보여 줘. 채팅에서 바로 저장할 수 없으면 각각 업로드할 수 있는 ZIP 파일로 줘.
 마지막에 각 스킬을 부르는 말을 한 줄씩 알려 줘. 원본을 가져오지 못한 파일이 있으면 어떤 파일인지 알려 줘.</code><button class="copy" type="button" data-copy>채팅용 설치 요청 복사</button></div>
-<p>응답에 스킬 저장 버튼이 보이면 세 스킬을 각각 저장하세요. ZIP 파일을 받았다면 <strong>Customize → Skills</strong>에서 스킬 추가 메뉴를 열고 파일을 하나씩 업로드하세요.</p>
-<p><strong>설치 확인</strong> · 같은 목록에서 <code>grilling</code>, <code>humanize-scan</code>, <code>grammar-checker</code>가 켜져 있는지 확인하세요. 세 개가 보이면 <a href="#s4">첫 글감으로 써보기</a>로 넘어가세요.</p>
+</details>
 
 ## B. 클로드 코드에서 설치하기
 <p>아래는 맥에서 진행한 방법이에요. 이미 설치했다면 아래 ‘설치 확인’으로 넘어가세요. 처음이라면 클로드 코드를 열고 <strong>클로드 코드 대화 입력창</strong>에 아래 명령을 위에서부터 한 줄씩 붙여넣으세요. 한 줄을 보낼 때마다 엔터를 누르세요.</p>
@@ -83,7 +94,7 @@ https://github.com/DaleSeo/korean-skills/tree/main/skills/grammar-checker
 <p><strong>후</strong> 이제 이름은 한 번만 말씀하시면 돼요. 케이크 받으실 때 기다리지 않으셔도 될 거예요. 혹시 헷갈리시면 언제든지 물어봐 주세요!</p>
 
 ## 스킬이 보이지 않을 때
-<p><strong>A · 클로드 채팅</strong>에서 평소처럼 답만 돌아오면 <strong>Customize → Skills</strong>에서 해당 스킬이 켜져 있는지 확인하세요. 그런 다음 위의 A 요청문처럼 스킬 이름을 넣어 다시 보내세요.</p>
+<p><strong>A · 클로드 채팅</strong>에서 평소처럼 답만 돌아오면 브라우저에서 <strong>플러그인 → 내 플러그인</strong>을 열고 해당 스킬이 목록에 있는지 확인하세요. 그런 다음 위의 A 요청문처럼 스킬 이름을 넣어 다시 보내세요.</p>
 <p><strong>B · 클로드 코드</strong>에서 설치한 명령이 보이지 않으면 같은 폴더에서 클로드 코드를 다시 여세요. <code>/plugin</code>의 <strong>Installed</strong> 탭에서 설치 상태를 확인할 수 있어요.</p>
 
 ## 설치 없이 써보는 글쓰기 프롬프트
