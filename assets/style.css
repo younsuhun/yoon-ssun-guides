@@ -224,7 +224,7 @@ article:has(.writing-routes) .section p { max-width: 39em; }
 .writing-files a:hover { background: var(--leaf); }
 .writing-files strong, .writing-files small { display: block; }
 .writing-files small { color: var(--quiet); font-size: .87rem; }
-.file-action { color: var(--green); font-weight: 650; white-space: nowrap; }
+.writing-files .file-action { color: var(--green); font-weight: 650; white-space: nowrap; }
 article:has(.writing-routes) ol { padding-left: 1.55rem; }
 article:has(.writing-routes) ol li + li { margin-top: .45rem; }
 article:has(.writing-routes) .cmd { align-items: flex-start; border-radius: 6px; padding: .5rem .55rem .5rem .9rem; }
