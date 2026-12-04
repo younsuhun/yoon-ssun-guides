@@ -51,7 +51,8 @@ def read_part(text, path):
     parts = re.split(r"^## (.+?)\s*$", front[2], flags=re.M)
     body = {name: text.strip() for name, text in zip(parts[1::2], parts[2::2])}
     unknown = set(body) - set(HEADINGS + ["공통 주의", "원리가 뭐냐면요?"])
-    if unknown:
+    g["html_sections"] = data.get("본문형식") == "HTML 섹션"
+    if unknown and not g["html_sections"]:
         raise ValueError(f"{path.name}: 양식의 소제목을 확인하세요: {unknown}")
     g["search_terms"] = ", ".join(tags(data.get("검색어")))
     g["body"] = body
@@ -70,6 +71,9 @@ def read_part(text, path):
         "파일이나 질문이 외부로 전송되는 설정은 설명하고 내 선택을 기다려 주세요. "
         "설치와 첫 사용을 한 단계씩 진행하고, 마지막에는 성공 여부를 확인할 방법을 알려 주세요. "
         "직접 실행할 수 없다면 내가 보내는 실제 결과를 보고 판단해 주세요.")
+    if g["html_sections"]:
+        g["sections"] = list(enumerate(body, 1))
+        g["steps"] = int(data.get("단계수", 0))
     return g
 
 
