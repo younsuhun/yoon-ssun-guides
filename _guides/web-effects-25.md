@@ -1,0 +1,217 @@
+---
+주소: web-effects-25
+제목: 클로드 코드 스킬 하나로 웹사이트에 움직이는 효과 넣기 (효과 25개)
+AI: Claude Code
+주제: 웹 디자인
+검색어: 테이스트 스킬, taste-skill, 웹 효과, 효과, 디자인, 구슬, 빛줄기, 지구본
+문제: 사이트 첫 화면이 밋밋한데, 움직이는 효과를 직접 만들 줄 모를 때
+해결: taste-skill을 설치하고 효과 이름을 대면 클로드 코드가 사이트에 넣어 줘요. 효과 25개가 각각 어떤 사이트에 어울리는지와 그대로 붙여넣을 문장을 모았어요.
+업데이트: 2026-12-06
+공식: https://github.com/Leonxlnx/taste-skill
+본문형식: HTML 섹션
+단계수: 2
+---
+## 먼저, 이런 사이트에만 쓰세요
+<p>이 효과들은 <strong>AI·소프트웨어·개발 도구·게임·기술 제품</strong> 사이트용이에요. 만든 사람이 스킬 규칙에 그렇게 적어 놨어요.</p>
+<p>아래 사이트에는 쓰지 말라고 적혀 있어요. 사진, 글자, 단색으로 채우는 쪽이 낫다는 이유예요.</p>
+<ul><li>카페·식당·숙소·가게</li><li>일반 상품 브랜드</li><li>서비스 회사·에이전시·스튜디오</li></ul>
+<p>내 사이트가 여기에 해당하면 이 글의 효과는 넣지 않는 걸 권해요.</p>
+<p><small>출처: taste-skill <code>references/effects-usage.md</code> “The gate (house rule 8)”. 2026-12-06에 설치된 2.5.1판 파일을 직접 열어 확인했어요.</small></p>
+
+## 설치하기
+<p><a href="https://github.com/Leonxlnx/taste-skill">taste-skill</a>은 깃허브 별 126,052개(2026-12-06 기준), MIT 라이선스로 공개된 무료 스킬이에요. API 키는 필요 없어요.</p>
+<p><strong>클로드 코드 대화 입력창</strong>에 아래 두 줄을 한 줄씩 붙여넣으세요. 한 줄 넣을 때마다 엔터를 누르세요.</p>
+<div class="cmd"><code>/plugin marketplace add Leonxlnx/taste-skill</code><button class="copy" type="button" data-copy>복사</button></div>
+<div class="cmd"><code>/plugin install taste-skill@taste-skill</code><button class="copy" type="button" data-copy>복사</button></div>
+<aside class="writing-check"><strong>필요한 것</strong><p>Node 22 이상, 그리고 크롬·엣지·크로미움 중 하나가 컴퓨터에 있어야 해요. 없으면 클로드 코드에 “Node 22 이상이 깔려 있는지 확인해 줘”라고 물어보세요.</p></aside>
+<p><small>출처: taste-skill README 99줄(조건), 107~108줄(설치 명령).</small></p>
+
+## 효과 하나 붙이기
+<ol>
+<li>내 사이트 폴더에서 클로드 코드를 여세요.</li>
+<li>아래 <a href="#s5">효과 25개</a>에서 하나를 고르세요.</li>
+<li>그 효과의 붙여넣기 문장을 복사해 클로드 코드에 넣으세요.</li>
+<li>클로드 코드에 “브라우저에서 볼 수 있게 띄워 줘”라고 부탁해 확인하세요.</li>
+</ol>
+<h3>직접 시켜 본 결과</h3>
+<p>효과가 없는 예시 사이트 폴더에서 새 클로드 코드를 열고 아래 문장 하나만 넣었어요.</p>
+<div class="cmd"><code>taste-skill 효과 `orb-sphere`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<img src="../../assets/web-effects/test-orb.jpg" alt="붙여넣기 문장 하나로 오른쪽 칸에 구가 그려진 예시 사이트" loading="lazy" width="1440" height="900">
+<ul>
+<li>구가 오른쪽 칸에 그려졌어요. 걸린 시간은 <strong>3분 20초</strong>였어요.</li>
+<li>클로드 코드가 스킬 안의 파일 3개를 사이트 폴더로 복사하고 <code>index.html</code>을 두 군데 고쳤어요. 동영상이나 다른 라이브러리는 받지 않았어요.</li>
+<li>조건: 파일 3개짜리 작은 예시 사이트, 효과 1개, 2026-12-06에 한 번 잰 값이에요. 사이트가 크면 더 걸릴 수 있어요. 나머지 24개 문장은 아직 시켜 보지 않았어요.</li>
+</ul>
+<aside class="writing-check"><strong>효과가 안 보일 때</strong><p>사이트 파일을 더블클릭해서 열면 효과가 안 보여요. 같은 사이트를 파일로 바로 열었더니 오른쪽 칸이 비어 있었어요. 클로드 코드에 “브라우저에서 볼 수 있게 띄워 줘”라고 부탁하세요. 인터넷에 올린 사이트는 그대로 보여요.</p></aside>
+<p>확인이 끝나면 사이트 폴더에 <code>.taste-skill</code> 폴더가 남아 있을 수 있어요. 시험 때 클로드 코드는 지워도 된다고 안내했어요. 직접 지워 보지는 않았어요.</p>
+
+## 릴스에 나온 사이트 5개
+<p>아래 화면은 사진이 아니라 실제로 돌아가는 예시 사이트예요. 효과가 그 자리에서 움직여요. 효과를 보여 주려고 만든 사이트이고 실제 서비스가 아니에요. 여기 화면은 실제 속도 그대로예요.</p>
+<aside class="writing-check"><strong>화면이 멈춰 보인다면</strong><p>휴대폰이나 컴퓨터에 ‘동작 줄이기’ 설정이 켜져 있으면 효과가 한 장면으로 멈춰요. 고장이 아니라 효과가 그 설정을 따르는 거예요. 설정을 끄면 움직여요.</p></aside>
+
+<h3>AI 비서 앱 · 천천히 도는 구슬</h3>
+<div class="demo-frame"><iframe src="../../assets/web-effects/demo/1-orb.html" title="AI 비서 앱 · 천천히 도는 구슬 예시 사이트" loading="lazy"></iframe></div>
+<p><a href="../../assets/web-effects/demo/1-orb.html">새 창에서 크게 보기</a></p>
+<p>효과 이름은 <code>orb-sphere</code>예요. 첫 화면 전체에 깔고 구는 오른쪽에 뒀어요.</p>
+<div class="cmd"><code>taste-skill 효과 `orb-sphere`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+
+<h3>앱 출시 페이지 · 쏟아지는 빛줄기</h3>
+<div class="demo-frame"><iframe src="../../assets/web-effects/demo/2-rays.html" title="앱 출시 페이지 · 쏟아지는 빛줄기 예시 사이트" loading="lazy"></iframe></div>
+<p><a href="../../assets/web-effects/demo/2-rays.html">새 창에서 크게 보기</a></p>
+<p>효과 이름은 <code>god-rays</code>예요. 어두운 바탕에서만 돼요.</p>
+<div class="cmd"><code>taste-skill 효과 `god-rays`를 첫 화면 배경에 깔아 줘. 가운데 제목 자리는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+
+<h3>개발 도구 · 글자로 그린 구</h3>
+<div class="demo-frame"><iframe src="../../assets/web-effects/demo/3-ascii.html" title="개발 도구 · 글자로 그린 구 예시 사이트" loading="lazy"></iframe></div>
+<p><a href="../../assets/web-effects/demo/3-ascii.html">새 창에서 크게 보기</a></p>
+<p>효과 이름은 <code>ascii-shade</code>예요. 오른쪽 칸에 넣었어요.</p>
+<div class="cmd"><code>taste-skill 효과 `ascii-shade`를 첫 화면 오른쪽 칸에 넣어 줘. 위에는 작은 입력창 하나만 올려 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+
+<h3>업무 자동화 · 흐르는 신호</h3>
+<div class="demo-frame"><iframe src="../../assets/web-effects/demo/4-grid.html" title="업무 자동화 · 흐르는 신호 예시 사이트" loading="lazy"></iframe></div>
+<p><a href="../../assets/web-effects/demo/4-grid.html">새 창에서 크게 보기</a></p>
+<p>효과 이름은 <code>grid-pulse</code>예요. 첫 화면 전체에 깔았어요.</p>
+<div class="cmd"><code>taste-skill 효과 `grid-pulse`를 기능 카드 묶음 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+
+<h3>해외 결제 · 도는 지구본</h3>
+<div class="demo-frame"><iframe src="../../assets/web-effects/demo/5-globe.html" title="해외 결제 · 도는 지구본 예시 사이트" loading="lazy"></iframe></div>
+<p><a href="../../assets/web-effects/demo/5-globe.html">새 창에서 크게 보기</a></p>
+<p>효과 이름은 <code>dotted-globe</code>예요. 오른쪽 칸에 넣었더니 지구본이 칸 아래로 잘려서 첫 화면 전체로 옮겼어요. 만든 사람은 전 세계 결제·인프라·물류·네트워크 제품에만 쓰라고 적어 놨어요.</p>
+<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+
+
+## 효과 25개, 어디에 어울리나
+<p>‘하는 일’은 만든 사람의 설명을 옮긴 거예요. ‘어울리는 곳’은 윤 쑨의 판단이에요. 붙여넣기 문장의 자리(첫 화면, 카드, 띠, 바닥글)는 내 사이트에 맞게 바꿔 쓰세요.</p>
+<ul><li><strong>주인공형</strong>: 그림 안에 주인공(구, 빛줄기, 조명)이 있어요. 위에는 작은 입력창 하나 정도만 올려요.</li><li><strong>바탕형</strong>: 고르게 퍼진 무늬예요. 큰 화면 캡처나 카드를 올려도 돼요.</li><li><strong>테두리형</strong>: 카드나 입력창 테두리에만 빛이 돌아요(16번 하나).</li><li><strong>무게</strong>: 만든 사람이 표시한 값이에요. 윤 쑨이 잰 값이 아니에요.</li></ul>
+
+<h3>필름·입자 2개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>1. <code>film-light-leak</code><br><small>첫 화면·카드·띠<br>밝은 사이트 안 됨<br>주인공형 · 가벼움</small></td><td>어두운 화면 한쪽 가장자리로 빛이 새어 들어오고, 고운 필름 입자가 움직인다</td><td>영화 오프닝처럼 첫 화면 제목에 시선을 모은다</td></tr>
+<tr><td>2. <code>grain-gradient</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>페이지 색 덩어리가 고운 입자 아래에서 천천히 흐른다. 인쇄물 질감</td><td>밋밋한 단색 배경에 질감을 준다. 25종 중 가장 무난하다</td></tr>
+</tbody></table></div>
+<p><strong>1번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `film-light-leak`을 첫 화면 배경에 깔아 줘. 제목이 있는 왼쪽 아래는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>2번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `grain-gradient`를 바닥글 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>점·글자로 찍기 4개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>3. <code>ascii-shade</code><br><small>첫 화면·카드·바닥글<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>고정폭 글자만으로 그린 구(또는 구름, 물결)가 천천히 돈다. 코드처럼 보인다</td><td>"코드·AI가 일한다"는 느낌. 개발 도구, AI 자동화 서비스 첫 화면</td></tr>
+<tr><td>4. <code>bayer-dither</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>부드러운 빛을 네모난 픽셀로 찍는다. 페이지 색 2~3개만 쓴다</td><td>8비트 게임 같은 레트로 느낌</td></tr>
+<tr><td>5. <code>halftone-screen</code><br><small>첫 화면·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>그라데이션이나 큰 구를 잡지 확대 사진 같은 둥근 망점으로 찍는다</td><td>잡지·포스터 느낌. 뉴스레터, 콘텐츠 서비스</td></tr>
+<tr><td>6. <code>line-engraving</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>가는 평행선이 어두운 곳에서 굵어진다. 지폐 판화 같다. <strong>움직이지 않는다</strong></td><td>신뢰·고급감(지폐·증권). 움직임이 없어 가장 차분하다</td></tr>
+</tbody></table></div>
+<p><strong>3번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `ascii-shade`를 첫 화면 오른쪽 칸에 넣어 줘. 위에는 작은 입력창 하나만 올려 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>4번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `bayer-dither`를 기능 카드 묶음의 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>5번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `halftone-screen`을 마지막 '시작하기' 띠 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>6번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `line-engraving`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>색 덩어리·커튼 3개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>7. <code>aurora-curtains</code><br><small>첫 화면·띠·바닥글<br>밝은 사이트 안 됨<br>주인공형 · 보통</small></td><td>밤하늘에 S자로 접힌 빛 커튼이 천천히 흔들린다</td><td>몽환적인 마무리. 맨 끝 '시작하기' 띠</td></tr>
+<tr><td>8. <code>gradient-mesh</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>페이지 색 섬들이 접히는 면 위에서 섞인다. 가는 격자를 얹을 수도 있다</td><td>흔한 '서비스 첫 화면' 배경. <strong>보라색을 쓰면 AI 티가 난다</strong>(스킬도 보라색을 금지)</td></tr>
+<tr><td>9. <code>painterly-landscape</code><br><small>첫 화면·카드<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>붓으로 찍은 흐릿한 풍경(하늘, 먼 언덕, 빛 받은 언덕). UI 창 아래에 까는 용도</td><td>앱 화면 캡처 뒤 배경. 캡처를 돋보이게 한다</td></tr>
+</tbody></table></div>
+<p><strong>7번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `aurora-curtains`를 맨 아래 '시작하기' 띠에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>8번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `gradient-mesh`를 첫 화면 배경에 깔아 줘. 보라색은 빼 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>9번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `painterly-landscape`를 첫 화면 앱 캡처 창 뒤에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>빛 7개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>10. <code>god-rays</code><br><small>첫 화면·띠<br>밝은 사이트 안 됨<br>주인공형 · 보통</small></td><td>위에서 안개를 뚫고 빛기둥이 떨어진다. 빛 속에 먼지가 떠다닌다</td><td>극적인 등장. 출시·발표 페이지</td></tr>
+<tr><td>11. <code>orb-sphere</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>성운이 도는 구 하나. 테두리가 빛나고 빛 입자가 있다(밝은 사이트에서는 어두운 유리구)</td><td>AI 서비스의 '두뇌' 같은 주인공 이미지</td></tr>
+<tr><td>12. <code>prism-dispersion</code><br><small>첫 화면·카드·띠<br>어두운 사이트만<br>주인공형 · 가벼움</small></td><td>흰 빛줄기가 어두운 방을 지나며 무지개 부채꼴로 갈라진다</td><td>"하나 넣으면 여러 개로" 바뀌는 서비스의 비유(번역, 변환, 요약)</td></tr>
+<tr><td>13. <code>soft-light-bars</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>주인공형 · 가벼움</small></td><td>한쪽에 몰린 세로 빛 막대 4~7개. 블라인드 사이로 든 빛 같다. 옆은 글자 자리로 비운다</td><td>글자 옆의 조용한 조명. 바닥글에도 된다</td></tr>
+<tr><td>14. <code>spotlight-cone</code><br><small>첫 화면·카드<br>밝은 사이트 안 됨<br>주인공형 · 가벼움</small></td><td>화면 밖에서 비스듬한 무대 조명이 안개를 지나 바닥에 둥글게 떨어진다</td><td>제품이나 앱 화면을 무대 위 주인공처럼 세운다</td></tr>
+<tr><td>15. <code>caustics</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>곡선 모양 빛이 모였다 흩어진다. 수영장 바닥의 햇빛 같다</td><td>시원하고 맑은 느낌. 밝은 사이트에서도 된다</td></tr>
+<tr><td>16. <code>edge-glow</code><br><small>카드<br>밝은 사이트 됨<br>테두리형 · 가벼움</small></td><td>카드나 입력창 테두리를 빛이 돈다. 머리는 밝고 꼬리는 길다. <strong>이름을 대야만 나온다</strong></td><td>"여기에 입력하세요" 입력창, 또는 추천 요금제 하나 강조</td></tr>
+</tbody></table></div>
+<p><strong>10번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `god-rays`를 첫 화면 배경에 깔아 줘. 가운데 제목 자리는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>11번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `orb-sphere`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>12번 붙여넣기</strong></p>
+<div class="cmd"><code>어두운 사이트야. taste-skill 효과 `prism-dispersion`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>13번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `soft-light-bars`를 첫 화면에 깔아 줘. 글자는 빛 막대 반대편에 둬 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>14번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `spotlight-cone`을 앱 캡처 카드 뒤에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>15번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `caustics`를 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>16번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `edge-glow`를 메인 입력창 테두리에만 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>무늬 6개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>17. <code>dot-terrain</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>레이저 스캔 같은 점 구름 땅이 한쪽에서 빛을 받으며 천천히 일렁인다</td><td>데이터·측정·지도 서비스</td></tr>
+<tr><td>18. <code>grid-pulse</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>가는 격자선을 따라 신호가 흐르고, 지나간 칸이 켜졌다 꺼진다. 회로 같다</td><td>"연결·자동화로 데이터가 흐른다"는 느낌</td></tr>
+<tr><td>19. <code>ruled-grounds</code><br><small>카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>고운 점 눈금 위 4칸마다 작은 십자, 넓은 빛이 천천히 지나간다</td><td>설계도·노트 느낌. UI 카드 밑에 까는 용도</td></tr>
+<tr><td>20. <code>contour-lines</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>지형도. 가는 등고선과 강조선, 높이별 색, 천천히 숨 쉬듯 움직인다</td><td>차분한 분석 느낌. 바닥글에도 된다</td></tr>
+<tr><td>21. <code>dotted-globe</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>실제 대륙이 찍힌 점 지구본이 돌고, 두 도시 사이에 호가 하나씩 뜬다. <strong>이름을 대야만 나온다</strong></td><td><strong>전 세계 결제·물류·네트워크 서비스에만</strong>(원문 조건)</td></tr>
+<tr><td>22. <code>ridgeline</code><br><small>띠<br>밝은 사이트 됨<br>주인공형 · 가벼움</small></td><td>가는 선이 겹쳐 봉우리를 이루고, 한 줄만 강조색이다. <strong>이름을 대야만 나온다</strong></td><td>섹션과 섹션 사이 구분 띠. 혼자 쓰면 음반 표지처럼 보인다(원문 경고)</td></tr>
+</tbody></table></div>
+<p><strong>17번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `dot-terrain`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>18번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `grid-pulse`를 기능 카드 묶음 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>19번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `ruled-grounds`를 앱 화면 카드 밑에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>20번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `contour-lines`를 바닥글 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>21번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>22번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `ridgeline`을 기능 소개와 요금제 사이 구분 띠로 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>재질 2개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>23. <code>fluted-glass</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>세로 홈이 파인 유리판 너머로 페이지 색이 비친다. 홈마다 뒤쪽이 얇게 휜다</td><td>고급 매장 유리 같은 느낌. 하니가 다룬 '리퀴드 글래스'와 다른 결의 유리</td></tr>
+<tr><td>24. <code>silk-folds</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>한 가지 색 공단에 큰 주름이 불규칙하게 지고, 넓은 윤기가 천천히 움직인다</td><td>부드럽고 고급스러운 바탕</td></tr>
+</tbody></table></div>
+<p><strong>23번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `fluted-glass`를 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<p><strong>24번 붙여넣기</strong></p>
+<div class="cmd"><code>taste-skill 효과 `silk-folds`를 마지막 '시작하기' 띠에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<h3>사진 1개</h3>
+<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
+<tr><td>25. <code>duotone-grade</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>섹션의 사진을 페이지 색 2~3가지로 바꾸고 정지 입자를 얹는다. <strong>움직이지 않는다. 이름을 대야만 나온다</strong></td><td>색이 제각각인 사진 여러 장을 한 톤으로 맞춘다</td></tr>
+</tbody></table></div>
+<aside class="writing-check"><strong>25번은 권하지 않아요</strong><p>같은 스킬 규칙에 “사진은 어떤 페이지에서도 필터나 색 보정을 하지 않는다”, “<code>duotone-grade</code>는 사이트 주인의 사진에는 절대 쓰지 않는다”고 적혀 있어요. 직접 넣어 보니 사진이 초록·회색 톤으로 바뀌고 옷 색이 사라졌어요.</p></aside>
+<p><small>출처: taste-skill <code>assets/effects/index.json</code>, <code>assets/effects/README.md</code>, <code>references/effects-usage.md</code> 55·106줄.</small></p>
+
+## 고르는 팁
+<div class="scroll"><table><thead><tr><th>내 사이트가</th><th>먼저 볼 효과</th></tr></thead><tbody>
+<tr><td>흰 바탕 AI 서비스</td><td><code>caustics</code>, <code>orb-sphere</code>, <code>grain-gradient</code></td></tr>
+<tr><td>어두운 바탕 AI·개발 도구</td><td><code>god-rays</code>, <code>prism-dispersion</code>, <code>ascii-shade</code></td></tr>
+<tr><td>자동화·연결 서비스</td><td><code>grid-pulse</code></td></tr>
+<tr><td>앱 화면 캡처가 주인공</td><td><code>painterly-landscape</code>, <code>spotlight-cone</code>, <code>ruled-grounds</code></td></tr>
+<tr><td>입력창 하나가 핵심</td><td><code>edge-glow</code></td></tr>
+<tr><td>움직임이 부담스럽다</td><td><code>line-engraving</code>(움직이지 않아요)</td></tr>
+</tbody></table></div>
+<p>이 표는 윤 쑨의 판단이에요.</p>
+<p>효과 이름은 표에 적힌 그대로 붙여넣으세요. 없는 이름을 대면 클로드가 비슷한 것을 지어낼 수 있어요. 만든 사람은 10월 31일에 “보기 나쁘거나 싸 보인다”는 이유로 효과 11개(액체 크롬, 대리석, 파티클 등)를 뺐어요.</p>
+
+## 넣을 때 지킬 것 3가지
+<h3>한 페이지에 움직이는 효과는 하나</h3>
+<p>첫 화면 배경 하나, 또는 큰 칸 하나에만 쓰세요. 글 뒤, 페이지 전체 배경, 스크롤해도 따라오는 고정 배경에는 쓰지 않아요.</p>
+<h3>사진이나 큰 캡처가 있으면 바탕형</h3>
+<p>큰 사진이 있는 사이트에 25개를 하나씩 넣어 봤어요. 25개 모두 그려졌지만, 주인공형 4개(<code>halftone-screen</code>, <code>orb-sphere</code>, <code>ascii-shade</code>, <code>dotted-globe</code>)는 주인공이 사진 뒤로 숨었어요. 지구본은 거의 안 보였어요.</p>
+<img src="../../assets/web-effects/all-1-13.jpg" alt="큰 사진이 있는 사이트에 효과 13개를 하나씩 넣은 화면 모음" loading="lazy" width="1440" height="1221">
+<img src="../../assets/web-effects/all-14-25.jpg" alt="큰 사진이 있는 사이트에 나머지 효과 12개를 하나씩 넣은 화면 모음" loading="lazy" width="1440" height="1221">
+<p>그림 속 번호는 이름 알파벳 순서라 위 표의 번호와 달라요. 효과 이름으로 찾으세요.</p>
+<p>이 사이트는 사진이 큰 자료 보관함이라 효과가 어울리는 곳이 아니에요. 안 어울리면 어떻게 보이는지 보는 용도예요.</p>
+<h3>제목 자리는 알려 주기</h3>
+<p>효과 위에 제목을 올릴 때는 “제목이 있는 왼쪽은 잔잔하게 비워 줘”처럼 글자 위치를 알려 주세요. 그 부분만 효과가 잔잔해져요.</p>
+<h3>알아서 처리되는 것</h3>
+<ul><li>화면 밖으로 나가거나 다른 탭을 보면 멈춰요.</li><li>휴대폰에서 ‘동작 줄이기’를 켜 두면 한 장면으로 멈춰요.</li><li>3D를 못 그리는 기기에서는 같은 색의 정지 그림이 나와요.</li></ul>
+<p><small>출처: taste-skill <code>references/effects-usage.md</code> “Tech budget”, <code>assets/effects/README.md</code> “Params”, “Built in”.</small></p>
+
+## 아직 재지 못한 것
+<div class="scroll"><table><thead><tr><th>항목</th><th>상태</th></tr></thead><tbody>
+<tr><td>효과 하나 붙이는 시간</td><td>한 번만 쟀어요. <code>orb-sphere</code> 하나, 작은 예시 사이트에서 3분 20초</td></tr>
+<tr><td>나머지 24개 붙여넣기 문장</td><td>아직 시켜 보지 않았어요</td></tr>
+<tr><td>휴대폰에서 느려지는지</td><td>못 쟀어요. 표의 ‘무게’는 만든 사람 표시예요</td></tr>
+<tr><td>휴대폰 폭 화면</td><td>안 찍었어요</td></tr>
+</tbody></table></div>

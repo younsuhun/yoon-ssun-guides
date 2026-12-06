@@ -290,3 +290,11 @@ article:has(.writing-routes) .cmd .copy { min-height: 44px; min-width: 44px; }
 .writing-example > div + div { margin-top: 8px; background: var(--leaf); }
 .writing-example dt { font-size: .9rem; }
 .writing-example dd { margin: 4px 0 0; max-width: 39em; }
+
+/* 가이드 본문 그림 */
+.section img { display: block; max-width: 100%; height: auto; margin: 12px 0; border-radius: var(--r-lg); border: 1px solid var(--line); }
+/* 가이드 안에 넣는 예시 사이트(1440×900을 칸 너비에 맞춰 줄임) */
+.demo-frame { aspect-ratio: 16 / 10; overflow: hidden; margin: 12px 0; border-radius: var(--r-lg); border: 1px solid var(--line); }
+.demo-frame iframe { width: 1440px; height: 900px; border: 0; transform-origin: 0 0; transform: scale(var(--s, .4)); }
+.fx-table td:first-child code { white-space: nowrap; }
+.fx-table td:first-child { min-width: 132px; }
