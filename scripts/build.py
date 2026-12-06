@@ -1,5 +1,6 @@
 """Build the AI archive from the editor's Korean Markdown form."""
 import argparse
+import hashlib
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -175,7 +176,7 @@ def build():
             origin=origin, canonical=origin+"/"+(route+"/" if route else ""), og=og,
             analytics=site["analytics_token"] if not args.offline and origin.startswith("https:") else "",
             ai_counts=ai_counts, topic_counts=sorted(counts["topic"].items()), link=link,
-            asset=lambda name:os.path.relpath(out/"assets"/name,folder),
+            asset=lambda name:os.path.relpath(out/"assets"/name,folder)+"?v="+hashlib.md5((out/"assets"/name).read_bytes()).hexdigest()[:8],
             render_body=render_body, related=[x for x in guides if x!=g][:2])
         (folder/"index.html").write_text(rendered, encoding="utf-8")
     page("", "home",site["title"],site["subline"])
