@@ -125,7 +125,7 @@ AI: Claude Code
 
 ## 쓰는 법
 **클로드 코드에 붙여넣기** · 강도 선택
-/ponytail lite · full · ultra
+/ponytail lite, full, ultra
 끄기
 ```
 /ponytail off

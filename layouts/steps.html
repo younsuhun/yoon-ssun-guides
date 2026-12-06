@@ -2,5 +2,5 @@
 {% for number, name in g.sections if not (grouped and number==8) %}<section id="{{ prefix }}s{{ number }}" class="section {{ 'warn' if number==8 else '' }}"><h2>{{ name }}</h2>
 {% if number==1 %}<p>{{ g.problem }}</p>
 {% elif number==2 %}{% if g.body.get(name) %}{{ render_body(g.body[name]) }}{% else %}<div class="diagram"><figure>{{ d.icon(g.kind,false) if g.kind else '' }}<figcaption>{{ g.before }}</figcaption></figure><b>→</b><figure>{{ d.icon(g.kind,true) if g.kind else '' }}<figcaption>{{ g.after }}</figcaption></figure></div>{% endif %}{% if g.term %}<aside><b>용어</b>　{{ g.term }}</aside>{% endif %}
-{% elif number==9 %}<a class="source" href="{{ g.source }}">{{ g.source }} ↗</a>
-{% else %}{% if number in [3,4] and g.body.get(name) %}<small class="steplabel">STEP {{ g.step_numbers[name] }}{% if g.times.get(name) %} · {{ g.times[name] }}{% endif %}</small>{% endif %}{% if number==6 %}<b class="measure">제작자 측정</b>{% endif %}{{ render_body(g.body.get(name,'')) }}{% endif %}</section>{% endfor %}
+{% elif number==9 %}<a class="source" href="{{ g.source }}">{{ g.source }}</a>
+{% else %}{% if number in [3,4] and g.body.get(name) %}<small class="steplabel"><span>{{ g.step_numbers[name] }}단계</span>{% if g.times.get(name) %}<span>{{ g.times[name] }}</span>{% endif %}</small>{% endif %}{% if number==6 %}<b class="measure">제작자 측정</b>{% endif %}{{ render_body(g.body.get(name,'')) }}{% endif %}</section>{% endfor %}
