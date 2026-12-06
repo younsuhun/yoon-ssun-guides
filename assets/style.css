@@ -40,7 +40,6 @@ a { color: inherit; text-underline-offset: .26em; }
 }
 .brand, .top nav a, .card, .back, .tool-index a { text-decoration: none; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 19px; font-weight: 680; letter-spacing: -.055em; }
-.book { display: inline-block; width: 11px; height: 19px; background: var(--accent); clip-path: polygon(0 0,100% 0,100% 100%,50% 74%,0 100%); }
 .top nav { display: flex; gap: 18px; }
 .top nav a, .back { font-size: 14px; color: var(--secondary); padding: 10px 0; }
 .hero {
