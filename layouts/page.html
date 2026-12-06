@@ -5,6 +5,12 @@
 <{{ h }}>{{ g.title }}</{{ h }}><p>{{ g.problem }}<br>{{ g.solution }}</p>
 <footer><span>{% if g.read %}<span>읽는 시간 {{ g.read }}</span>{% endif %}<span>{{ g.steps }}단계</span></span><b>글 읽기</b></footer></a>
 {%- endmacro %}
+{% macro row(g, h="h3") -%}
+<a class="card row" href="{{ link('guides/'+g.slug) }}" data-ai='{{ g.ai|tojson }}' data-topic='{{ g.topic|tojson }}' data-search="{{ g.keywords }}">
+<div class="row-main"><{{ h }}>{{ g.title }}</{{ h }}><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div></div>
+<dl class="row-text"><div><dt>문제</dt><dd>{{ g.problem }}</dd></div><div><dt>해결</dt><dd>{{ g.solution }}</dd></div></dl>
+<span class="row-go"><span>{{ g.steps }}단계</span><b>글 읽기</b></span></a>
+{%- endmacro %}
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }}{% if title != site.title %} · {{ site.title }}{% endif %}</title><meta name="description" content="{{ desc }}">
 <meta property="og:site_name" content="{{ site.title }}"><meta property="og:type" content="{{ 'article' if mode=='guide' else 'website' }}"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:image" content="{{ origin }}/assets/{{ og }}"><meta property="og:url" content="{{ canonical }}"><link rel="canonical" href="{{ canonical }}">
@@ -13,14 +19,20 @@
 <body><header class="top"><div class="wrap"><a class="brand" href="{{ link('') }}" aria-label="{{ site.title }} 홈"><span class="book" aria-hidden="true"></span>{{ site.title }}</a><nav><a href="{{ link('guides') }}">가이드</a>{% if site.instagram %}<a href="{{ site.instagram }}">인스타그램</a>{% endif %}</nav></div></header>
 <main class="wrap{% if mode=='guide' %} reading-layout{% endif %}">
 {% if mode=='home' %}
+{% set demo = site.hero_demo %}{% set dg = guides|selectattr('slug','equalto',demo.guide)|first if demo else none %}
 <section class="hero" aria-labelledby="welcome-title" data-enter>
 <div class="hero-text">
 <h1 id="welcome-title">{% set lines = site.headline.split(', ', 1) %}{{ lines[0] }}{% if lines|length > 1 %},<br>{{ lines[1] }}{% endif %}</h1>
 <p class="lead">{{ site.subline }}</p>
 <a class="cta" href="#archive">{{ site.button }}</a>
+<p class="byline"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진"><span>{{ site.title }}</span></p>
 </div>
-<figure class="hero-visual"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진" fetchpriority="high">
-{% if guides %}<a class="float" href="{{ link('guides/'+guides[0].slug) }}"><small>새 가이드</small><strong>{{ guides[0].title }}</strong></a>{% endif %}</figure>
+{% if dg %}<div class="demo">
+<a class="demo-head" href="{{ link('guides/'+dg.slug) }}"><span class="tags">{% for label in dg.ai + dg.topic %}<span>{{ label }}</span>{% endfor %}</span><strong>{{ dg.title }}</strong></a>
+<p class="demo-problem">{{ dg.problem }}</p>
+<ol class="demo-steps">{% for line in demo.steps %}<li><span class="demo-n">{{ loop.index }}</span><div class="cmd"><code>{{ line }}</code><button type="button" class="copy" data-copy>복사</button></div></li>{% endfor %}</ol>
+<a class="demo-more" href="{{ link('guides/'+dg.slug) }}">이 가이드 전체 보기</a>
+</div>{% endif %}
 </section>
 {% endif %}
 {% if mode in ['home','list'] %}
@@ -29,7 +41,7 @@
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="가이드 검색" placeholder="제목, 도구, 주제로 검색"></label>
 {% for kind,label,values in [('ai','도구',ai_counts),('topic','주제',topic_counts)] %}<div class="filter" role="group" aria-label="{{ label }} 필터"><strong>{{ label }}</strong><div>{% for value,n in [('',guides|length)]+values %}<button data-filter="{{ kind }}" data-value="{{ value }}" aria-pressed="{{ 'false' if value else 'true' }}">{{ value or '전체' }} <em>{{ n }}</em></button>{% endfor %}</div></div>{% endfor %}</div>
 <div class="results"><strong aria-live="polite"><span id="total">{{ guides|length }}</span>편</strong><button id="reset">필터 초기화</button></div>
-<div class="grid" id="cards">{% for g in guides %}{{ card(g, "h2" if mode=="list" else "h3") }}{% endfor %}</div><p id="empty" hidden>조건에 맞는 가이드가 없어요. 검색어나 필터를 바꿔 보세요.</p></section>
+<div class="rows" id="cards">{% for g in guides %}{{ row(g, "h2" if mode=="list" else "h3") }}{% endfor %}</div><p id="empty" hidden>조건에 맞는 가이드가 없어요. 검색어나 필터를 바꿔 보세요.</p></section>
 {% else %}
 {% set chapters = g.tools or [g] %}
 {% set installs = chapters|selectattr("body.설치")|list %}

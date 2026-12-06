@@ -1,3 +1,5 @@
+> 2026-12-06 덮어씀: 색은 사이트 브랜드 초록(assets/style.css :root)을 쓴다. 아래 색 표는 쓰지 않음. 스타일 방향(Minimalism & Swiss)과 패턴만 따른다.
+
 # Design System Master File
 
 > **LOGIC:** When building a specific page, first check `design-system/pages/[page-name].md`.

@@ -6,3 +6,8 @@ button: 가이드 보러 가기
 instagram: ""
 analytics_token: ""
 ai_tags: [ChatGPT, Claude, Claude Code]
+hero_demo:
+  guide: token-3
+  steps:
+    - /plugin marketplace add DietrichGebert/ponytail
+    - /plugin install ponytail@ponytail
