@@ -140,3 +140,26 @@ if (contents) {
 for (const frame of document.querySelectorAll('.demo-frame')) {
   new ResizeObserver(([entry]) => frame.style.setProperty('--s', entry.contentRect.width / 1440)).observe(frame);
 }
+
+// 효과 칸과 예시 사이트: 화면 가까이 왔을 때만 켜고, 멀어지면 끈다(휴대폰 부담 줄이기)
+const fxSource = new URL('web-effects/demo/effects/fx.js', document.currentScript.src).href;
+const lazyVisuals = document.querySelectorAll('[data-fx-lazy], iframe[data-src]');
+if (lazyVisuals.length) {
+  let fxModule;
+  const watcher = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (target.tagName === 'IFRAME') {
+        if (isIntersecting === (target.dataset.on === '1')) continue;
+        target.dataset.on = isIntersecting ? '1' : '';
+        target.src = isIntersecting ? target.dataset.src : 'about:blank';
+      } else if (isIntersecting) {
+        target.dataset.fx = target.dataset.fxLazy;
+        (fxModule ||= import(fxSource)).then(module => target.dataset.fx && module.default.mountAll(target));
+      } else {
+        target.__fx?.destroy();
+        delete target.dataset.fx;
+      }
+    }
+  }, { rootMargin: '400px 0px' });
+  lazyVisuals.forEach(element => watcher.observe(element));
+}

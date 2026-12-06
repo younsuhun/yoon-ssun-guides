@@ -18,6 +18,8 @@
   --note: #f0f3f0;
   --green: #325c48;
   --accent: #274836;
+  /* 효과 칸의 어두운 예시용 */
+  --night: #0f1a14; --night-surface: #17241c; --night-ink: #e8efe9; --night-quiet: #9db0a3; --night-green: #7fd8a4; --night-deep: #08140c;
   --accent-deep: #1b3326;
   --on-accent: #fafbfa;
   --leaf: #e8f0eb;
@@ -298,3 +300,45 @@ article:has(.writing-routes) .cmd .copy { min-height: 44px; min-width: 44px; }
 .demo-frame iframe { width: 1440px; height: 900px; border: 0; transform-origin: 0 0; transform: scale(var(--s, .4)); }
 .fx-table td:first-child code { white-space: nowrap; }
 .fx-table td:first-child { min-width: 132px; }
+/* 효과 25개 칸: 사이트 뼈대 위에 효과를 얹어 '넣는 자리'를 보여 준다 */
+.fx-card { margin: 28px 0 36px; }
+.fx-tile { --fx-bg: var(--paper); --fx-surface: var(--surface); --fx-ink: var(--ink); --fx-muted: var(--quiet); --fx-accent: var(--green); --fx-accent-ink: var(--paper);
+  --sk: color-mix(in oklab, var(--fx-ink) 78%, transparent); --sk2: color-mix(in oklab, var(--fx-ink) 26%, transparent);
+  position: relative; display: flex; flex-direction: column; aspect-ratio: 16 / 10; margin: 12px 0 4px; overflow: hidden;
+  background: var(--fx-bg); border: 1px solid var(--line); border-radius: var(--r-lg); }
+.fx-tile--dark { --fx-bg: var(--night); --fx-surface: var(--night-surface); --fx-ink: var(--night-ink); --fx-muted: var(--night-quiet); --fx-accent: var(--night-green); --fx-accent-ink: var(--night-deep); }
+.fx-ground { position: relative; isolation: isolate; overflow: hidden; }
+.fx-tile .sk-full { flex: 1; display: flex; flex-direction: column; }
+.sk-nav { display: flex; align-items: center; gap: 4%; padding: 4% 6% 0; }
+.sk-nav i { width: 9%; height: 7px; border-radius: 4px; background: var(--sk); margin-right: auto; }
+.sk-nav span { width: 6%; height: 4px; border-radius: 2px; background: var(--sk2); }
+.sk-text { display: flex; flex-direction: column; gap: 7px; width: 46%; margin: auto 0 auto 6%; }
+.sk-text b { height: 12px; border-radius: 4px; background: var(--sk); }
+.sk-text em { height: 5px; border-radius: 3px; background: var(--sk2); }
+.sk-text .short { width: 62%; }
+.sk-text u, .sk-band u, .sk-input u { width: 34%; height: 16px; margin-top: 6px; border-radius: 999px; background: var(--fx-accent); }
+.sk-cols { flex: 1; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4%; padding: 0 6% 5% 0; }
+.sk-cols .sk-text { width: 78%; margin: 0 0 0 12%; }
+.sk-panel { height: 84%; border-radius: 12px; }
+.sk-window { width: 58%; margin: auto; padding: 0 0 5%; border-radius: 8px; background: var(--fx-surface); border: 1px solid var(--sk2); display: flex; flex-direction: column; gap: 7px; }
+.sk-window p { display: flex; gap: 4px; margin: 0; padding: 7px 8px; border-bottom: 1px solid var(--sk2); }
+.sk-window p i { width: 6px; height: 6px; border-radius: 50%; background: var(--sk2); }
+.sk-window span { height: 6px; margin: 0 8%; border-radius: 3px; background: var(--sk2); }
+.sk-window span.short { width: 40%; }
+.sk-cardrow { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4%; margin: 5% 6% 6%; padding: 6%; border-radius: 12px; }
+.sk-cardrow div { border-radius: 8px; background: color-mix(in oklab, var(--fx-surface) 88%, transparent); border: 1px solid var(--sk2); }
+.fx-tile--footer .sk-text, .fx-tile--band .sk-text { margin: auto 0 auto 6%; }
+.sk-footer { height: 26%; display: flex; align-items: center; gap: 5%; padding: 0 6%; border-top: 1px solid var(--sk2); }
+.sk-footer span { width: 12%; height: 5px; border-radius: 3px; background: var(--sk); }
+.sk-band { height: 38%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.sk-band b { width: 36%; height: 10px; border-radius: 4px; background: var(--sk); }
+.sk-band u { width: 16%; }
+.sk-center { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.sk-center > b { width: 40%; height: 12px; border-radius: 4px; background: var(--sk); }
+.sk-input { width: 62%; height: 22%; display: flex; align-items: center; justify-content: space-between; padding: 0 4%; border-radius: 10px; }
+.sk-input em { width: 46%; height: 6px; border-radius: 3px; background: var(--sk2); }
+.sk-input u { width: 14%; margin: 0; }
+.sk-block { flex: 1; display: flex; }
+.sk-divider { height: 30%; }
+.sk-row { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4%; padding: 4% 6% 5%; }
+.sk-row i { border-radius: 8px; border: 1px solid var(--sk2); }

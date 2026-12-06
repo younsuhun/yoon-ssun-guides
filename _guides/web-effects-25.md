@@ -78,134 +78,245 @@ AI: Claude Code
 <p>화면이 멈춰 있다면 <a href="#s1">맨 위의 확인 방법</a>을 보세요.</p>
 
 <h3>AI 비서 앱 · 천천히 도는 구슬</h3>
-<div class="demo-frame"><iframe src="../../assets/web-effects/demo/1-orb.html" title="AI 비서 앱 · 천천히 도는 구슬 예시 사이트" loading="lazy"></iframe></div>
+<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/1-orb.html" title="AI 비서 앱 · 천천히 도는 구슬 예시 사이트"></iframe></div>
 <p><a href="../../assets/web-effects/demo/1-orb.html">새 창에서 크게 보기</a></p>
 <p>효과 이름은 <code>orb-sphere</code>예요. 첫 화면 전체에 깔고 구는 오른쪽에 뒀어요.</p>
 <div class="cmd"><code>taste-skill 효과 `orb-sphere`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
 <h3>앱 출시 페이지 · 쏟아지는 빛줄기</h3>
-<div class="demo-frame"><iframe src="../../assets/web-effects/demo/2-rays.html" title="앱 출시 페이지 · 쏟아지는 빛줄기 예시 사이트" loading="lazy"></iframe></div>
+<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/2-rays.html" title="앱 출시 페이지 · 쏟아지는 빛줄기 예시 사이트"></iframe></div>
 <p><a href="../../assets/web-effects/demo/2-rays.html">새 창에서 크게 보기</a></p>
 <p>효과 이름은 <code>god-rays</code>예요. 어두운 바탕에서만 돼요.</p>
 <div class="cmd"><code>taste-skill 효과 `god-rays`를 첫 화면 배경에 깔아 줘. 가운데 제목 자리는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
-<h3>개발 도구 · 글자로 그린 구</h3>
-<div class="demo-frame"><iframe src="../../assets/web-effects/demo/3-ascii.html" title="개발 도구 · 글자로 그린 구 예시 사이트" loading="lazy"></iframe></div>
+<h3>개발 도구 · 글자로 그린 물결</h3>
+<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/3-ascii.html" title="개발 도구 · 글자로 그린 물결 예시 사이트"></iframe></div>
 <p><a href="../../assets/web-effects/demo/3-ascii.html">새 창에서 크게 보기</a></p>
-<p>효과 이름은 <code>ascii-shade</code>예요. 오른쪽 칸에 넣었어요.</p>
+<p>효과 이름은 <code>ascii-shade</code>예요. 오른쪽 칸에 넣었어요. 이 효과는 모양을 구·구름·물결 중에서 고를 수 있어요. 여기서는 물결이에요.</p>
 <div class="cmd"><code>taste-skill 효과 `ascii-shade`를 첫 화면 오른쪽 칸에 넣어 줘. 위에는 작은 입력창 하나만 올려 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
 <h3>업무 자동화 · 흐르는 신호</h3>
-<div class="demo-frame"><iframe src="../../assets/web-effects/demo/4-grid.html" title="업무 자동화 · 흐르는 신호 예시 사이트" loading="lazy"></iframe></div>
+<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/4-grid.html" title="업무 자동화 · 흐르는 신호 예시 사이트"></iframe></div>
 <p><a href="../../assets/web-effects/demo/4-grid.html">새 창에서 크게 보기</a></p>
 <p>효과 이름은 <code>grid-pulse</code>예요. 첫 화면 전체에 깔았어요.</p>
 <div class="cmd"><code>taste-skill 효과 `grid-pulse`를 기능 카드 묶음 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
 <h3>해외 결제 · 도는 지구본</h3>
-<div class="demo-frame"><iframe src="../../assets/web-effects/demo/5-globe.html" title="해외 결제 · 도는 지구본 예시 사이트" loading="lazy"></iframe></div>
+<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/5-globe.html" title="해외 결제 · 도는 지구본 예시 사이트"></iframe></div>
 <p><a href="../../assets/web-effects/demo/5-globe.html">새 창에서 크게 보기</a></p>
 <p>효과 이름은 <code>dotted-globe</code>예요. 오른쪽 칸에 넣었더니 지구본이 칸 아래로 잘려서 첫 화면 전체로 옮겼어요. 만든 사람은 전 세계 결제·인프라·물류·네트워크 제품에만 쓰라고 적어 놨어요.</p>
-<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 전체에 크게 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
 
 ## 효과 25개, 어디에 어울리나
-<p>‘하는 일’은 만든 사람의 설명을 옮긴 거예요. ‘어울리는 곳’은 윤 쑨의 판단이에요. 붙여넣기 문장의 자리(첫 화면, 카드, 띠, 바닥글)는 내 사이트에 맞게 바꿔 쓰세요.</p>
+<p>칸 안의 화면은 효과를 <strong>사이트 어디에 넣는지</strong> 보여 주려고 만든 뼈대 그림이에요. 회색 막대는 제목·글·버튼 자리예요. 효과는 사진이 아니라 실제로 돌아가요. 색은 이 사이트의 초록을 그대로 가져다 쓴 거라, 내 사이트에 넣으면 내 사이트 색으로 나와요.</p>
+<p>첫 줄 설명은 만든 사람의 설명을 옮긴 거예요. ‘어울리는 곳’은 윤 쑨의 판단이에요. 붙여넣기 문장의 자리(첫 화면, 카드, 띠, 바닥글)는 내 사이트에 맞게 바꿔 쓰세요.</p>
 <ul><li><strong>주인공형</strong>: 그림 안에 주인공(구, 빛줄기, 조명)이 있어요. 위에는 작은 입력창 하나 정도만 올려요.</li><li><strong>바탕형</strong>: 고르게 퍼진 무늬예요. 큰 화면 캡처나 카드를 올려도 돼요.</li><li><strong>테두리형</strong>: 카드나 입력창 테두리에만 빛이 돌아요(16번 하나).</li><li><strong>무게</strong>: 만든 사람이 표시한 값이에요. 윤 쑨이 잰 값이 아니에요.</li></ul>
 
 <h3>필름·입자 2개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>1. <code>film-light-leak</code><br><small>첫 화면·카드·띠<br>밝은 사이트 안 됨<br>주인공형 · 가벼움</small></td><td>어두운 화면 한쪽 가장자리로 빛이 새어 들어오고, 고운 필름 입자가 움직인다</td><td>영화 오프닝처럼 첫 화면 제목에 시선을 모은다</td></tr>
-<tr><td>2. <code>grain-gradient</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>페이지 색 덩어리가 고운 입자 아래에서 천천히 흐른다. 인쇄물 질감</td><td>밋밋한 단색 배경에 질감을 준다. 25종 중 가장 무난하다</td></tr>
-</tbody></table></div>
-<p><strong>1번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>1. <code>film-light-leak</code></strong></p>
+<figure class="fx-tile fx-tile--hero fx-tile--dark" role="img" aria-label="film-light-leak 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="film-light-leak" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>어두운 화면 한쪽 가장자리로 빛이 새어 들어오고, 고운 필름 입자가 움직인다</p>
+<p><strong>어울리는 곳</strong> 영화 오프닝처럼 첫 화면 제목에 시선을 모은다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 안 됨, 주인공형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `film-light-leak`을 첫 화면 배경에 깔아 줘. 제목이 있는 왼쪽 아래는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>2번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>2. <code>grain-gradient</code></strong></p>
+<figure class="fx-tile fx-tile--footer" role="img" aria-label="grain-gradient 효과를 바닥글 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-footer" data-fx-lazy="grain-gradient" data-fx-seed="7"><span></span><span></span><span></span><span></span></div></figure>
+<p><small>넣은 자리: 바닥글 배경</small></p>
+<p>페이지 색 덩어리가 고운 입자 아래에서 천천히 흐른다. 인쇄물 질감</p>
+<p><strong>어울리는 곳</strong> 밋밋한 단색 배경에 질감을 준다. 25종 중 가장 무난하다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠·바닥글, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `grain-gradient`를 바닥글 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>점·글자로 찍기 4개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>3. <code>ascii-shade</code><br><small>첫 화면·카드·바닥글<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>고정폭 글자만으로 그린 구(또는 구름, 물결)가 천천히 돈다. 코드처럼 보인다</td><td>"코드·AI가 일한다"는 느낌. 개발 도구, AI 자동화 서비스 첫 화면</td></tr>
-<tr><td>4. <code>bayer-dither</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>부드러운 빛을 네모난 픽셀로 찍는다. 페이지 색 2~3개만 쓴다</td><td>8비트 게임 같은 레트로 느낌</td></tr>
-<tr><td>5. <code>halftone-screen</code><br><small>첫 화면·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>그라데이션이나 큰 구를 잡지 확대 사진 같은 둥근 망점으로 찍는다</td><td>잡지·포스터 느낌. 뉴스레터, 콘텐츠 서비스</td></tr>
-<tr><td>6. <code>line-engraving</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>가는 평행선이 어두운 곳에서 굵어진다. 지폐 판화 같다. <strong>움직이지 않는다</strong></td><td>신뢰·고급감(지폐·증권). 움직임이 없어 가장 차분하다</td></tr>
-</tbody></table></div>
-<p><strong>3번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>3. <code>ascii-shade</code></strong></p>
+<figure class="fx-tile fx-tile--side" role="img" aria-label="ascii-shade 효과를 첫 화면 오른쪽 칸에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-cols"><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-panel" data-fx-lazy="ascii-shade" data-fx-seed="7" data-fx-params='{"source":0}'></div></div></figure>
+<p><small>넣은 자리: 첫 화면 오른쪽 칸</small></p>
+<p>고정폭 글자만으로 그린 구(또는 구름, 물결)가 천천히 돈다. 코드처럼 보인다</p>
+<p><strong>어울리는 곳</strong> "코드·AI가 일한다"는 느낌. 개발 도구, AI 자동화 서비스 첫 화면</p>
+<p><small>놓는 자리: 첫 화면·카드·바닥글, 밝은 사이트 됨, 주인공형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `ascii-shade`를 첫 화면 오른쪽 칸에 넣어 줘. 위에는 작은 입력창 하나만 올려 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>4번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>4. <code>bayer-dither</code></strong></p>
+<figure class="fx-tile fx-tile--cards" role="img" aria-label="bayer-dither 효과를 카드 묶음 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="fx-ground sk-cardrow" data-fx-lazy="bayer-dither" data-fx-seed="7"><div></div><div></div><div></div></div></figure>
+<p><small>넣은 자리: 카드 묶음 배경</small></p>
+<p>부드러운 빛을 네모난 픽셀로 찍는다. 페이지 색 2~3개만 쓴다</p>
+<p><strong>어울리는 곳</strong> 8비트 게임 같은 레트로 느낌</p>
+<p><small>놓는 자리: 첫 화면·카드·띠·바닥글, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `bayer-dither`를 기능 카드 묶음의 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>5번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>5. <code>halftone-screen</code></strong></p>
+<figure class="fx-tile fx-tile--band" role="img" aria-label="halftone-screen 효과를 맨 아래 띠 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-band" data-fx-lazy="halftone-screen" data-fx-seed="7"><b></b><u></u></div></figure>
+<p><small>넣은 자리: 맨 아래 띠 배경</small></p>
+<p>그라데이션이나 큰 구를 잡지 확대 사진 같은 둥근 망점으로 찍는다</p>
+<p><strong>어울리는 곳</strong> 잡지·포스터 느낌. 뉴스레터, 콘텐츠 서비스</p>
+<p><small>놓는 자리: 첫 화면·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `halftone-screen`을 마지막 '시작하기' 띠 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>6번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>6. <code>line-engraving</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="line-engraving 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="line-engraving" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>가는 평행선이 어두운 곳에서 굵어진다. 지폐 판화 같다. <strong>움직이지 않는다</strong></p>
+<p><strong>어울리는 곳</strong> 신뢰·고급감(지폐·증권). 움직임이 없어 가장 차분하다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `line-engraving`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>색 덩어리·커튼 3개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>7. <code>aurora-curtains</code><br><small>첫 화면·띠·바닥글<br>밝은 사이트 안 됨<br>주인공형 · 보통</small></td><td>밤하늘에 S자로 접힌 빛 커튼이 천천히 흔들린다</td><td>몽환적인 마무리. 맨 끝 '시작하기' 띠</td></tr>
-<tr><td>8. <code>gradient-mesh</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>페이지 색 섬들이 접히는 면 위에서 섞인다. 가는 격자를 얹을 수도 있다</td><td>흔한 '서비스 첫 화면' 배경. <strong>보라색을 쓰면 AI 티가 난다</strong>(스킬도 보라색을 금지)</td></tr>
-<tr><td>9. <code>painterly-landscape</code><br><small>첫 화면·카드<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>붓으로 찍은 흐릿한 풍경(하늘, 먼 언덕, 빛 받은 언덕). UI 창 아래에 까는 용도</td><td>앱 화면 캡처 뒤 배경. 캡처를 돋보이게 한다</td></tr>
-</tbody></table></div>
-<p><strong>7번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>7. <code>aurora-curtains</code></strong></p>
+<figure class="fx-tile fx-tile--band fx-tile--dark" role="img" aria-label="aurora-curtains 효과를 맨 아래 띠 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-band" data-fx-lazy="aurora-curtains" data-fx-seed="7"><b></b><u></u></div></figure>
+<p><small>넣은 자리: 맨 아래 띠 배경</small></p>
+<p>밤하늘에 S자로 접힌 빛 커튼이 천천히 흔들린다</p>
+<p><strong>어울리는 곳</strong> 몽환적인 마무리. 맨 끝 '시작하기' 띠</p>
+<p><small>놓는 자리: 첫 화면·띠·바닥글, 밝은 사이트 안 됨, 주인공형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `aurora-curtains`를 맨 아래 '시작하기' 띠에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>8번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>8. <code>gradient-mesh</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="gradient-mesh 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="gradient-mesh" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>페이지 색 섬들이 접히는 면 위에서 섞인다. 가는 격자를 얹을 수도 있다</p>
+<p><strong>어울리는 곳</strong> 흔한 '서비스 첫 화면' 배경. <strong>보라색을 쓰면 AI 티가 난다</strong>(스킬도 보라색을 금지)</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `gradient-mesh`를 첫 화면 배경에 깔아 줘. 보라색은 빼 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>9번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>9. <code>painterly-landscape</code></strong></p>
+<figure class="fx-tile fx-tile--window" role="img" aria-label="painterly-landscape 효과를 앱 화면 창 뒤에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="painterly-landscape" data-fx-seed="7"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-window"><p><i></i><i></i><i></i></p><span></span><span></span><span class="short"></span></div></div></figure>
+<p><small>넣은 자리: 앱 화면 창 뒤</small></p>
+<p>붓으로 찍은 흐릿한 풍경(하늘, 먼 언덕, 빛 받은 언덕). UI 창 아래에 까는 용도</p>
+<p><strong>어울리는 곳</strong> 앱 화면 캡처 뒤 배경. 캡처를 돋보이게 한다</p>
+<p><small>놓는 자리: 첫 화면·카드, 밝은 사이트 됨, 바탕형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `painterly-landscape`를 첫 화면 앱 캡처 창 뒤에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>빛 7개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>10. <code>god-rays</code><br><small>첫 화면·띠<br>밝은 사이트 안 됨<br>주인공형 · 보통</small></td><td>위에서 안개를 뚫고 빛기둥이 떨어진다. 빛 속에 먼지가 떠다닌다</td><td>극적인 등장. 출시·발표 페이지</td></tr>
-<tr><td>11. <code>orb-sphere</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>성운이 도는 구 하나. 테두리가 빛나고 빛 입자가 있다(밝은 사이트에서는 어두운 유리구)</td><td>AI 서비스의 '두뇌' 같은 주인공 이미지</td></tr>
-<tr><td>12. <code>prism-dispersion</code><br><small>첫 화면·카드·띠<br>어두운 사이트만<br>주인공형 · 가벼움</small></td><td>흰 빛줄기가 어두운 방을 지나며 무지개 부채꼴로 갈라진다</td><td>"하나 넣으면 여러 개로" 바뀌는 서비스의 비유(번역, 변환, 요약)</td></tr>
-<tr><td>13. <code>soft-light-bars</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>주인공형 · 가벼움</small></td><td>한쪽에 몰린 세로 빛 막대 4~7개. 블라인드 사이로 든 빛 같다. 옆은 글자 자리로 비운다</td><td>글자 옆의 조용한 조명. 바닥글에도 된다</td></tr>
-<tr><td>14. <code>spotlight-cone</code><br><small>첫 화면·카드<br>밝은 사이트 안 됨<br>주인공형 · 가벼움</small></td><td>화면 밖에서 비스듬한 무대 조명이 안개를 지나 바닥에 둥글게 떨어진다</td><td>제품이나 앱 화면을 무대 위 주인공처럼 세운다</td></tr>
-<tr><td>15. <code>caustics</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>곡선 모양 빛이 모였다 흩어진다. 수영장 바닥의 햇빛 같다</td><td>시원하고 맑은 느낌. 밝은 사이트에서도 된다</td></tr>
-<tr><td>16. <code>edge-glow</code><br><small>카드<br>밝은 사이트 됨<br>테두리형 · 가벼움</small></td><td>카드나 입력창 테두리를 빛이 돈다. 머리는 밝고 꼬리는 길다. <strong>이름을 대야만 나온다</strong></td><td>"여기에 입력하세요" 입력창, 또는 추천 요금제 하나 강조</td></tr>
-</tbody></table></div>
-<p><strong>10번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>10. <code>god-rays</code></strong></p>
+<figure class="fx-tile fx-tile--hero fx-tile--dark" role="img" aria-label="god-rays 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="god-rays" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>위에서 안개를 뚫고 빛기둥이 떨어진다. 빛 속에 먼지가 떠다닌다</p>
+<p><strong>어울리는 곳</strong> 극적인 등장. 출시·발표 페이지</p>
+<p><small>놓는 자리: 첫 화면·띠, 밝은 사이트 안 됨, 주인공형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `god-rays`를 첫 화면 배경에 깔아 줘. 가운데 제목 자리는 잔잔하게 비워 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>11번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>11. <code>orb-sphere</code></strong></p>
+<figure class="fx-tile fx-tile--side" role="img" aria-label="orb-sphere 효과를 첫 화면 오른쪽 칸에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-cols"><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-panel" data-fx-lazy="orb-sphere" data-fx-seed="7"></div></div></figure>
+<p><small>넣은 자리: 첫 화면 오른쪽 칸</small></p>
+<p>성운이 도는 구 하나. 테두리가 빛나고 빛 입자가 있다(밝은 사이트에서는 어두운 유리구)</p>
+<p><strong>어울리는 곳</strong> AI 서비스의 '두뇌' 같은 주인공 이미지</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 주인공형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `orb-sphere`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>12번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>12. <code>prism-dispersion</code></strong></p>
+<figure class="fx-tile fx-tile--hero fx-tile--dark" role="img" aria-label="prism-dispersion 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="prism-dispersion" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>흰 빛줄기가 어두운 방을 지나며 무지개 부채꼴로 갈라진다</p>
+<p><strong>어울리는 곳</strong> "하나 넣으면 여러 개로" 바뀌는 서비스의 비유(번역, 변환, 요약)</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 어두운 사이트만, 주인공형, 무게 가벼움</small></p>
 <div class="cmd"><code>어두운 사이트야. taste-skill 효과 `prism-dispersion`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>13번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>13. <code>soft-light-bars</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="soft-light-bars 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="soft-light-bars" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>한쪽에 몰린 세로 빛 막대 4~7개. 블라인드 사이로 든 빛 같다. 옆은 글자 자리로 비운다</p>
+<p><strong>어울리는 곳</strong> 글자 옆의 조용한 조명. 바닥글에도 된다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠·바닥글, 밝은 사이트 됨, 주인공형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `soft-light-bars`를 첫 화면에 깔아 줘. 글자는 빛 막대 반대편에 둬 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>14번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>14. <code>spotlight-cone</code></strong></p>
+<figure class="fx-tile fx-tile--window fx-tile--dark" role="img" aria-label="spotlight-cone 효과를 앱 화면 창 뒤에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="spotlight-cone" data-fx-seed="7"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-window"><p><i></i><i></i><i></i></p><span></span><span></span><span class="short"></span></div></div></figure>
+<p><small>넣은 자리: 앱 화면 창 뒤</small></p>
+<p>화면 밖에서 비스듬한 무대 조명이 안개를 지나 바닥에 둥글게 떨어진다</p>
+<p><strong>어울리는 곳</strong> 제품이나 앱 화면을 무대 위 주인공처럼 세운다</p>
+<p><small>놓는 자리: 첫 화면·카드, 밝은 사이트 안 됨, 주인공형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `spotlight-cone`을 앱 캡처 카드 뒤에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>15번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>15. <code>caustics</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="caustics 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="caustics" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>곡선 모양 빛이 모였다 흩어진다. 수영장 바닥의 햇빛 같다</p>
+<p><strong>어울리는 곳</strong> 시원하고 맑은 느낌. 밝은 사이트에서도 된다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 주인공형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `caustics`를 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>16번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>16. <code>edge-glow</code></strong></p>
+<figure class="fx-tile fx-tile--input" role="img" aria-label="edge-glow 효과를 입력창 테두리에 넣은 예시"><div class="sk-center"><b></b><div class="fx-ground sk-input" data-fx-lazy="edge-glow" data-fx-seed="7" data-fx-params='{"radius":10}'><em></em><u></u></div></div></figure>
+<p><small>넣은 자리: 입력창 테두리</small></p>
+<p>카드나 입력창 테두리를 빛이 돈다. 머리는 밝고 꼬리는 길다. <strong>이름을 대야만 나온다</strong></p>
+<p><strong>어울리는 곳</strong> "여기에 입력하세요" 입력창, 또는 추천 요금제 하나 강조</p>
+<p><small>놓는 자리: 카드, 밝은 사이트 됨, 테두리형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `edge-glow`를 메인 입력창 테두리에만 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>무늬 6개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>17. <code>dot-terrain</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>레이저 스캔 같은 점 구름 땅이 한쪽에서 빛을 받으며 천천히 일렁인다</td><td>데이터·측정·지도 서비스</td></tr>
-<tr><td>18. <code>grid-pulse</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>가는 격자선을 따라 신호가 흐르고, 지나간 칸이 켜졌다 꺼진다. 회로 같다</td><td>"연결·자동화로 데이터가 흐른다"는 느낌</td></tr>
-<tr><td>19. <code>ruled-grounds</code><br><small>카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>고운 점 눈금 위 4칸마다 작은 십자, 넓은 빛이 천천히 지나간다</td><td>설계도·노트 느낌. UI 카드 밑에 까는 용도</td></tr>
-<tr><td>20. <code>contour-lines</code><br><small>첫 화면·카드·띠·바닥글<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>지형도. 가는 등고선과 강조선, 높이별 색, 천천히 숨 쉬듯 움직인다</td><td>차분한 분석 느낌. 바닥글에도 된다</td></tr>
-<tr><td>21. <code>dotted-globe</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>주인공형 · 보통</small></td><td>실제 대륙이 찍힌 점 지구본이 돌고, 두 도시 사이에 호가 하나씩 뜬다. <strong>이름을 대야만 나온다</strong></td><td><strong>전 세계 결제·물류·네트워크 서비스에만</strong>(원문 조건)</td></tr>
-<tr><td>22. <code>ridgeline</code><br><small>띠<br>밝은 사이트 됨<br>주인공형 · 가벼움</small></td><td>가는 선이 겹쳐 봉우리를 이루고, 한 줄만 강조색이다. <strong>이름을 대야만 나온다</strong></td><td>섹션과 섹션 사이 구분 띠. 혼자 쓰면 음반 표지처럼 보인다(원문 경고)</td></tr>
-</tbody></table></div>
-<p><strong>17번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>17. <code>dot-terrain</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="dot-terrain 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="dot-terrain" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>레이저 스캔 같은 점 구름 땅이 한쪽에서 빛을 받으며 천천히 일렁인다</p>
+<p><strong>어울리는 곳</strong> 데이터·측정·지도 서비스</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `dot-terrain`을 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>18번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>18. <code>grid-pulse</code></strong></p>
+<figure class="fx-tile fx-tile--cards" role="img" aria-label="grid-pulse 효과를 카드 묶음 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="fx-ground sk-cardrow" data-fx-lazy="grid-pulse" data-fx-seed="7"><div></div><div></div><div></div></div></figure>
+<p><small>넣은 자리: 카드 묶음 배경</small></p>
+<p>가는 격자선을 따라 신호가 흐르고, 지나간 칸이 켜졌다 꺼진다. 회로 같다</p>
+<p><strong>어울리는 곳</strong> "연결·자동화로 데이터가 흐른다"는 느낌</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `grid-pulse`를 기능 카드 묶음 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>19번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>19. <code>ruled-grounds</code></strong></p>
+<figure class="fx-tile fx-tile--window" role="img" aria-label="ruled-grounds 효과를 앱 화면 창 뒤에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="ruled-grounds" data-fx-seed="7"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-window"><p><i></i><i></i><i></i></p><span></span><span></span><span class="short"></span></div></div></figure>
+<p><small>넣은 자리: 앱 화면 창 뒤</small></p>
+<p>고운 점 눈금 위 4칸마다 작은 십자, 넓은 빛이 천천히 지나간다</p>
+<p><strong>어울리는 곳</strong> 설계도·노트 느낌. UI 카드 밑에 까는 용도</p>
+<p><small>놓는 자리: 카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `ruled-grounds`를 앱 화면 카드 밑에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>20번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>20. <code>contour-lines</code></strong></p>
+<figure class="fx-tile fx-tile--footer" role="img" aria-label="contour-lines 효과를 바닥글 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-footer" data-fx-lazy="contour-lines" data-fx-seed="7"><span></span><span></span><span></span><span></span></div></figure>
+<p><small>넣은 자리: 바닥글 배경</small></p>
+<p>지형도. 가는 등고선과 강조선, 높이별 색, 천천히 숨 쉬듯 움직인다</p>
+<p><strong>어울리는 곳</strong> 차분한 분석 느낌. 바닥글에도 된다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠·바닥글, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `contour-lines`를 바닥글 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>21번 붙여넣기</strong></p>
-<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 오른쪽 칸에 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>22번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>21. <code>dotted-globe</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="dotted-globe 효과를 첫 화면 전체에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="dotted-globe" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.5}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 전체 (오른쪽 칸에 넣으면 아래가 잘려요)</small></p>
+<p>실제 대륙이 찍힌 점 지구본이 돌고, 두 도시 사이에 호가 하나씩 뜬다. <strong>이름을 대야만 나온다</strong></p>
+<p><strong>어울리는 곳</strong> <strong>전 세계 결제·물류·네트워크 서비스에만</strong>(원문 조건)</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 주인공형, 무게 보통</small></p>
+<div class="cmd"><code>taste-skill 효과 `dotted-globe`를 첫 화면 전체에 크게 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
+<div class="fx-card"><p><strong>22. <code>ridgeline</code></strong></p>
+<figure class="fx-tile fx-tile--divider" role="img" aria-label="ridgeline 효과를 칸과 칸 사이 구분 띠에 넣은 예시"><div class="sk-block"><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div><div class="fx-ground sk-divider" data-fx-lazy="ridgeline" data-fx-seed="7"></div><div class="sk-row"><i></i><i></i><i></i></div></figure>
+<p><small>넣은 자리: 칸과 칸 사이 구분 띠</small></p>
+<p>가는 선이 겹쳐 봉우리를 이루고, 한 줄만 강조색이다. <strong>이름을 대야만 나온다</strong></p>
+<p><strong>어울리는 곳</strong> 섹션과 섹션 사이 구분 띠. 혼자 쓰면 음반 표지처럼 보인다(원문 경고)</p>
+<p><small>놓는 자리: 띠, 밝은 사이트 됨, 주인공형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `ridgeline`을 기능 소개와 요금제 사이 구분 띠로 넣어 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>재질 2개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>23. <code>fluted-glass</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 보통</small></td><td>세로 홈이 파인 유리판 너머로 페이지 색이 비친다. 홈마다 뒤쪽이 얇게 휜다</td><td>고급 매장 유리 같은 느낌. 하니가 다룬 '리퀴드 글래스'와 다른 결의 유리</td></tr>
-<tr><td>24. <code>silk-folds</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>한 가지 색 공단에 큰 주름이 불규칙하게 지고, 넓은 윤기가 천천히 움직인다</td><td>부드럽고 고급스러운 바탕</td></tr>
-</tbody></table></div>
-<p><strong>23번 붙여넣기</strong></p>
+<div class="fx-card"><p><strong>23. <code>fluted-glass</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="fluted-glass 효과를 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="fluted-glass" data-fx-seed="7" data-fx-params='{"calmX":0.25,"calmY":0.55}'><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경</small></p>
+<p>세로 홈이 파인 유리판 너머로 페이지 색이 비친다. 홈마다 뒤쪽이 얇게 휜다</p>
+<p><strong>어울리는 곳</strong> 고급 매장 유리 같은 느낌. 하니가 다룬 '리퀴드 글래스'와 다른 결의 유리</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 보통</small></p>
 <div class="cmd"><code>taste-skill 효과 `fluted-glass`를 첫 화면 배경에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-<p><strong>24번 붙여넣기</strong></p>
+</div>
+<div class="fx-card"><p><strong>24. <code>silk-folds</code></strong></p>
+<figure class="fx-tile fx-tile--band" role="img" aria-label="silk-folds 효과를 맨 아래 띠 배경에 넣은 예시"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div><div class="fx-ground sk-band" data-fx-lazy="silk-folds" data-fx-seed="7"><b></b><u></u></div></figure>
+<p><small>넣은 자리: 맨 아래 띠 배경</small></p>
+<p>한 가지 색 공단에 큰 주름이 불규칙하게 지고, 넓은 윤기가 천천히 움직인다</p>
+<p><strong>어울리는 곳</strong> 부드럽고 고급스러운 바탕</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
 <div class="cmd"><code>taste-skill 효과 `silk-folds`를 마지막 '시작하기' 띠에 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
+</div>
 <h3>사진 1개</h3>
-<div class="scroll fx-table"><table><thead><tr><th>효과와 조건</th><th>하는 일</th><th>어울리는 곳</th></tr></thead><tbody>
-<tr><td>25. <code>duotone-grade</code><br><small>첫 화면·카드·띠<br>밝은 사이트 됨<br>바탕형 · 가벼움</small></td><td>섹션의 사진을 페이지 색 2~3가지로 바꾸고 정지 입자를 얹는다. <strong>움직이지 않는다. 이름을 대야만 나온다</strong></td><td>색이 제각각인 사진 여러 장을 한 톤으로 맞춘다</td></tr>
-</tbody></table></div>
+<div class="fx-card"><p><strong>25. <code>duotone-grade</code></strong></p>
+<p>섹션의 사진을 페이지 색 2~3가지로 바꾸고 정지 입자를 얹는다. <strong>움직이지 않는다. 이름을 대야만 나온다</strong></p>
+<p><strong>어울리는 곳</strong> 색이 제각각인 사진 여러 장을 한 톤으로 맞춘다</p>
+<p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
+</div>
 <aside class="writing-check"><strong>25번은 권하지 않아요</strong><p>같은 스킬 규칙에 “사진은 어떤 페이지에서도 필터나 색 보정을 하지 않는다”, “<code>duotone-grade</code>는 사이트 주인의 사진에는 절대 쓰지 않는다”고 적혀 있어요. 직접 넣어 보니 사진이 초록·회색 톤으로 바뀌고 옷 색이 사라졌어요.</p></aside>
 <p><small>출처: taste-skill <code>assets/effects/index.json</code>, <code>assets/effects/README.md</code>, <code>references/effects-usage.md</code> 55·106줄.</small></p>
 
