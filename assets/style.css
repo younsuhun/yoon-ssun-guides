@@ -56,7 +56,7 @@ a { color: inherit; text-underline-offset: .26em; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 600; letter-spacing: -.055em; }
 .top nav { display: flex; gap: 16px; }
 .top nav a, .back { font-size: 14px; color: var(--secondary); padding: 8px 0; }
-/* ② taste-skill hero: split, the real thing on the right (a guide's own install step with its copy buttons) */
+/* ② taste-skill hero: split, text left and a large portrait card right (trust); the install step sits right below */
 .hero {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -66,23 +66,13 @@ a { color: inherit; text-underline-offset: .26em; }
   padding: 48px 0 64px;
 }
 h1, h2, h3 { line-height: 1.23; letter-spacing: -.04em; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
-.hero-text { grid-column: 1 / span 6; padding-right: 24px; }
-.hero h1 { margin: 0; font-size: clamp(40px, 3.8vw, 56px); font-weight: 600; line-height: 1.16; text-wrap: pretty; }
+.hero-text { grid-column: 1 / span 7; padding-right: 24px; }
+.hero h1 { margin: 0; font-size: clamp(40px, 4vw, 60px); font-weight: 700; line-height: 1.16; text-wrap: pretty; }
 .lead { margin: 24px 0 32px; max-width: 26em; font-size: 19px; line-height: 1.6; color: var(--secondary); }
 .cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: var(--green); color: var(--on-accent); border-radius: var(--r); font-size: 18px; font-weight: 600; text-decoration: none; }
 .cta:hover { background: var(--accent); }
-.byline { display: flex; align-items: center; gap: 12px; margin: 48px 0 0; font-size: 15px; color: var(--quiet); }
-.byline img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: 50% 60%; }
-.demo { grid-column: 7 / span 6; padding: 32px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); }
-.demo-head { display: block; text-decoration: none; }
-.demo-head strong { display: block; margin-top: 12px; font-size: clamp(24px, 2.2vw, 30px); font-weight: 600; line-height: 1.3; letter-spacing: -.04em; }
-.demo-head:hover strong { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
-.demo-problem { margin: 8px 0 24px; color: var(--secondary); }
-.demo-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-.demo-steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); align-items: center; gap: 12px; }
-.demo-n { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: var(--on-accent); font-size: 15px; font-weight: 600; }
-.demo .cmd { margin: 0; align-items: center; border-radius: var(--r); }
-.demo-more { display: inline-block; margin-top: 24px; padding: 8px 0; color: var(--accent); font-weight: 600; text-underline-offset: .26em; }
+.portrait { grid-column: 8 / span 5; margin: 0; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; border-radius: var(--r-lg); border: 1px solid var(--line); }
 .card:hover h3, .card:hover h2, .top nav a:hover, .back:hover { color: var(--accent); }
 #archive { padding: 64px 0 8px; border-top: 1px solid var(--ink); scroll-margin-top: 16px; }
 main > #archive:first-child { margin-top: 0; }
@@ -191,8 +181,8 @@ th { border-top: 1px solid var(--ink); }
 }
 @media(prefers-reduced-motion: no-preference) {
   @keyframes enter { from { opacity: 0; transform: translateY(12px); } }
-  [data-enter] .hero-text, [data-enter] .demo { animation: enter 520ms ease-out both; }
-  [data-enter] .demo { animation-delay: 120ms; }
+  [data-enter] .hero-text, [data-enter] .portrait { animation: enter 520ms ease-out both; }
+  [data-enter] .portrait { animation-delay: 120ms; }
 }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media(max-width: 860px) {
@@ -201,8 +191,7 @@ th { border-top: 1px solid var(--ink); }
   .hero h1 { font-size: clamp(32px, 9vw, 40px); }
   .lead { font-size: 17px; margin: 16px 0 24px; }
   .cta { display: flex; justify-content: center; }
-  .byline { margin-top: 24px; }
-  .demo { padding: 20px; }
+  .portrait img { aspect-ratio: 1 / 1; }
   .row { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 24px 0; }
   .row::before { font-size: 24px; }
   .row-go { display: flex; align-items: baseline; gap: 16px; }

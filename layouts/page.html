@@ -20,20 +20,13 @@
 <body><header class="top"><div class="wrap"><a class="brand" href="{{ link('') }}" aria-label="{{ site.title }} 홈"><img src="{{ asset('yoon-ssun-mark.png') }}" width="33" height="16" alt="">{{ site.title }}</a><nav><a href="{{ link('guides') }}">가이드</a>{% if site.instagram %}<a href="{{ site.instagram }}">인스타그램</a>{% endif %}</nav></div></header>
 <main class="wrap{% if mode=='guide' %} reading-layout{% endif %}">
 {% if mode=='home' %}
-{% set demo = site.hero_demo %}{% set dg = guides|selectattr('slug','equalto',demo.guide)|first if demo else none %}
 <section class="hero" aria-labelledby="welcome-title" data-enter>
 <div class="hero-text">
 <h1 id="welcome-title">{% set lines = site.headline.split(', ', 1) %}{{ lines[0] }}{% if lines|length > 1 %},<br>{{ lines[1] }}{% endif %}</h1>
 <p class="lead">{{ site.subline }}</p>
 <a class="cta" href="#archive">{{ site.button }}</a>
-<p class="byline"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진"><span>{{ site.title }}</span></p>
 </div>
-{% if dg %}<div class="demo">
-<a class="demo-head" href="{{ link('guides/'+dg.slug) }}"><span class="tags">{% for label in dg.ai + dg.topic %}<span>{{ label }}</span>{% endfor %}</span><strong>{{ dg.title }}</strong></a>
-<p class="demo-problem">{{ dg.problem }}</p>
-<ol class="demo-steps">{% for line in demo.steps %}<li><span class="demo-n">{{ loop.index }}</span><div class="cmd"><code>{{ line }}</code><button type="button" class="copy" data-copy>복사</button></div></li>{% endfor %}</ol>
-<a class="demo-more" href="{{ link('guides/'+dg.slug) }}">이 가이드 전체 보기</a>
-</div>{% endif %}
+<figure class="portrait"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진" fetchpriority="high"></figure>
 </section>
 {% endif %}
 {% if mode in ['home','list'] %}

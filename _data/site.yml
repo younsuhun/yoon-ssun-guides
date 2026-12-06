@@ -1,13 +1,8 @@
 title: 윤 쑨
-headline: AI를 써보고 싶은데, 어디서부터 시작해야 할지 모르겠다면
-subline: 릴스에서 본 방법을 직접 해볼 수 있게, 어디에 뭘 입력하는지 순서대로 적어뒀어요.
+headline: "개발 모르는 1인\u00a0사업가를 위해, AI로 직접 해\u00a0본\u00a0것만 모아요"
+subline: 1인 사업을 하거나 준비하는 분께 필요한 AI 사용법을, 어디에 뭘 입력하는지까지 순서대로 적어 뒀어요. 개발은 AI가, 기획은 사람이.
 portrait: suhoon.jpg
-button: 가이드 보러 가기
+button: 자료 전체 보기
 instagram: ""
 analytics_token: ""
 ai_tags: [ChatGPT, Claude, Claude Code]
-hero_demo:
-  guide: token-3
-  steps:
-    - /plugin marketplace add DietrichGebert/ponytail
-    - /plugin install ponytail@ponytail
