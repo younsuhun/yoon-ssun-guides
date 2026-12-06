@@ -1,23 +1,26 @@
 {% import 'diagram.html' as d %}
-{% macro card(g) -%}
+{% macro card(g, h="h3") -%}
 <a class="card" href="{{ link('guides/'+g.slug) }}" data-ai='{{ g.ai|tojson }}' data-topic='{{ g.topic|tojson }}' data-search="{{ g.keywords }}" >
 <div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div>
-<h3>{{ g.title }}</h3><p>{{ g.problem }}<br>{{ g.solution }}</p>
-<footer><span>{% if g.read %}읽는 시간 {{ g.read }} · {% endif %}{{ g.steps }} STEP</span><b>글 읽기 <span aria-hidden="true">→</span></b></footer></a>
+<{{ h }}>{{ g.title }}</{{ h }}><p>{{ g.problem }}<br>{{ g.solution }}</p>
+<footer><span>{% if g.read %}<span>읽는 시간 {{ g.read }}</span>{% endif %}<span>{{ g.steps }}단계</span></span><b>글 읽기</b></footer></a>
 {%- endmacro %}
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }}{% if title != site.title %} · {{ site.title }}{% endif %}</title><meta name="description" content="{{ desc }}">
 <meta property="og:site_name" content="{{ site.title }}"><meta property="og:type" content="{{ 'article' if mode=='guide' else 'website' }}"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:image" content="{{ origin }}/assets/{{ og }}"><meta property="og:url" content="{{ canonical }}"><link rel="canonical" href="{{ canonical }}">
 <link rel="stylesheet" href="{{ asset('style.css') }}"><script defer src="{{ asset('site.js') }}"></script>
 {% if analytics %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{ {"token":analytics}|tojson }}'></script>{% endif %}</head>
-<body><header class="top"><div class="wrap"><a class="brand" href="{{ link('') }}" aria-label="{{ site.title }} 홈"><span class="book" aria-hidden="true"></span>{{ site.title }}</a><nav><a href="{{ link('guides') }}">가이드</a>{% if site.instagram %}<a href="{{ site.instagram }}">인스타그램 ↗</a>{% endif %}</nav></div></header>
+<body><header class="top"><div class="wrap"><a class="brand" href="{{ link('') }}" aria-label="{{ site.title }} 홈"><span class="book" aria-hidden="true"></span>{{ site.title }}</a><nav><a href="{{ link('guides') }}">가이드</a>{% if site.instagram %}<a href="{{ site.instagram }}">인스타그램</a>{% endif %}</nav></div></header>
 <main class="wrap{% if mode=='guide' %} reading-layout{% endif %}">
 {% if mode=='home' %}
-<section class="hero" aria-labelledby="welcome-title">
+<section class="hero" aria-labelledby="welcome-title" data-enter>
+<div class="hero-text">
 <h1 id="welcome-title">{% set lines = site.headline.split(', ', 1) %}{{ lines[0] }}{% if lines|length > 1 %},<br>{{ lines[1] }}{% endif %}</h1>
-<figure class="portrait"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진" fetchpriority="high"></figure>
-<div class="intro"><p>{{ site.subline }}</p></div>
-<a class="cta" href="#archive">{{ site.button }} <span aria-hidden="true">↓</span></a>
+<p class="lead">{{ site.subline }}</p>
+<a class="cta" href="#archive">{{ site.button }}</a>
+</div>
+<figure class="hero-visual"><img src="{{ asset(site.portrait) }}" width="720" height="960" alt="{{ site.title }}의 프로필 사진" fetchpriority="high">
+{% if guides %}<a class="float" href="{{ link('guides/'+guides[0].slug) }}"><small>새 가이드</small><strong>{{ guides[0].title }}</strong></a>{% endif %}</figure>
 </section>
 {% endif %}
 {% if mode in ['home','list'] %}
@@ -25,8 +28,8 @@
 <div class="filters">
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="가이드 검색" placeholder="제목, 도구, 주제로 검색"></label>
 {% for kind,label,values in [('ai','도구',ai_counts),('topic','주제',topic_counts)] %}<div class="filter" role="group" aria-label="{{ label }} 필터"><strong>{{ label }}</strong><div>{% for value,n in [('',guides|length)]+values %}<button data-filter="{{ kind }}" data-value="{{ value }}" aria-pressed="{{ 'false' if value else 'true' }}">{{ value or '전체' }} <em>{{ n }}</em></button>{% endfor %}</div></div>{% endfor %}</div>
-<div class="results"><strong aria-live="polite"><span id="total">{{ guides|length }}</span>편</strong><button id="reset">↺ 필터 초기화</button></div>
-<div class="grid" id="cards">{% for g in guides %}{{ card(g) }}{% endfor %}</div><p id="empty" hidden>조건에 맞는 가이드가 없어요. 검색어나 필터를 바꿔 보세요.</p></section>
+<div class="results"><strong aria-live="polite"><span id="total">{{ guides|length }}</span>편</strong><button id="reset">필터 초기화</button></div>
+<div class="grid" id="cards">{% for g in guides %}{{ card(g, "h2" if mode=="list" else "h3") }}{% endfor %}</div><p id="empty" hidden>조건에 맞는 가이드가 없어요. 검색어나 필터를 바꿔 보세요.</p></section>
 {% else %}
 {% set chapters = g.tools or [g] %}
 {% set installs = chapters|selectattr("body.설치")|list %}
@@ -40,7 +43,7 @@
 <ul>{% for number, name in chapter.sections if not (g.tools and number==8) %}<li><a href="#{{ prefix }}s{{ number }}">{{ name }}</a></li>{% endfor %}</ul>
 {% if g.tools %}</details>{% endif %}{% endfor %}
 </nav></details></aside>
-<article><a class="back" href="{{ link('guides') }}">← 가이드 목록</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date and g.show_date %}<small>업데이트 {{ g.date }}</small>{% endif %}
+<article><a class="back" href="{{ link('guides') }}">가이드 목록으로</a><div class="tags">{% for label in g.ai + g.topic %}<span>{{ label }}</span>{% endfor %}</div><h1>{{ title }}</h1><p class="summary">{{ desc }}</p>{% if g.date and g.show_date %}<small>업데이트 {{ g.date }}</small>{% endif %}
 {% if g.html_sections %}
 {% for number, name in g.sections %}<section class="section" id="s{{ number }}"><h2>{{ name }}</h2>{{ g.body[name]|safe }}</section>{% endfor %}
 {% else %}
@@ -52,7 +55,7 @@
 {% if g.bundle_prompt %}
 <section id="install-together" class="quick-install prompt">
 <h2>세 도구 한 번에 설치 요청하기</h2>
-<p><strong>클로드 코드에 붙여넣기</strong> · 컴퓨터에서 작업할 폴더를 클로드 코드로 열고, 대화창에 아래 글을 한 번만 붙여넣으세요. 맥과 윈도우 모두 같은 프롬프트를 써요. 실행 승인이 뜨면 어떤 도구를 설치하는지 확인하고 눌러주세요.</p>
+<p><strong>클로드 코드에 붙여넣기</strong><br>컴퓨터에서 작업할 폴더를 클로드 코드로 열고, 대화창에 아래 글을 한 번만 붙여넣으세요. 맥과 윈도우 모두 같은 프롬프트를 써요. 실행 승인이 뜨면 어떤 도구를 설치하는지 확인하고 눌러주세요.</p>
 <button type="button" class="copy" data-copy>설치 프롬프트 복사</button>
 <details><summary>복사할 프롬프트 읽기</summary><pre>{{ g.bundle_prompt|trim }}</pre></details>
 </section>
@@ -61,8 +64,8 @@
 <section id="quick-install" class="quick-install"><h2>{{ '하나만 써보고 싶다면?' if g.bundle_prompt else '빠른 설치' }}</h2>
 {% if g.tools %}<p>지금 겪는 문제를 골라 명령어를 한 줄씩 복사하세요.</p>{% endif %}
 {% for chapter in installs %}{% set prefix = chapter.slug ~ '-' if g.tools else '' %}
-{% if g.tools %}<details class="install-option" name="install-choice"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }} <span>· {{ chapter.problem }}</span></summary>{% endif %}
-<div class="install-body">{{ render_body(chapter.body['설치']) }}<div class="install-links"><a href="#{{ prefix }}s8">사용 전 주의</a><a href="{{ chapter.source }}">공식 출처 ↗</a><a href="#{{ prefix }}s4">설치 후 쓰는 법 ↓</a></div></div>
+{% if g.tools %}<details class="install-option" name="install-choice"{% if loop.first %} open{% endif %}><summary>{{ chapter.title }} <span>{{ chapter.problem }}</span></summary>{% endif %}
+<div class="install-body">{{ render_body(chapter.body['설치']) }}<div class="install-links"><a href="#{{ prefix }}s8">사용 전 주의</a><a href="{{ chapter.source }}">공식 출처</a><a href="#{{ prefix }}s4">설치 후 쓰는 법</a></div></div>
 {% if g.tools %}</details>{% endif %}{% endfor %}</section>
 {% endif %}
 {% if g.tools %}
