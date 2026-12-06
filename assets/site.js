@@ -91,3 +91,8 @@ if (contents) {
   markDestination();
   window.addEventListener('hashchange', markDestination);
 }
+
+// 예시 사이트 칸: 칸 너비에 맞춰 1440px 화면을 줄인다
+for (const frame of document.querySelectorAll('.demo-frame')) {
+  new ResizeObserver(([entry]) => frame.style.setProperty('--s', entry.contentRect.width / 1440)).observe(frame);
+}
