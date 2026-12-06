@@ -325,6 +325,8 @@ AI: Claude Code
 </div>
 <h3>사진 1개</h3>
 <div class="fx-card"><p><strong>25. <code>duotone-grade</code></strong></p>
+<figure class="fx-tile fx-tile--hero" role="img" aria-label="duotone-grade 효과를 사진 없이 첫 화면 배경에 넣은 예시"><div class="fx-ground sk-full" data-fx-lazy="duotone-grade" data-fx-seed="7"><div class="sk-nav"><i></i><span></span><span></span><span></span></div><div class="sk-text"><b></b><b class="short"></b><em></em><em class="short"></em><u></u></div></div></figure>
+<p><small>넣은 자리: 첫 화면 배경. 사진을 안 넣으면 창으로 들어오는 빛 그림이 대신 나옵니다</small></p>
 <p>섹션의 사진을 페이지 색 2~3가지로 바꾸고 정지 입자를 얹는다. <strong>움직이지 않는다. 이름을 대야만 나온다</strong></p>
 <p><strong>어울리는 곳</strong> 색이 제각각인 사진 여러 장을 한 톤으로 맞춘다</p>
 <p><small>놓는 자리: 첫 화면·카드·띠, 밝은 사이트 됨, 바탕형, 무게 가벼움</small></p>
