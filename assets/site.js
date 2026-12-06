@@ -1,3 +1,47 @@
+const archiveLink = document.querySelector('.hero .cta[href="#archive"]');
+const archive = document.getElementById('archive');
+
+if (archiveLink && archive) {
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let activeScroll;
+
+  archiveLink.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey || reduceMotion.matches) return;
+
+    const startY = window.scrollY;
+    const margin = parseFloat(getComputedStyle(archive).scrollMarginTop) || 0;
+    const maxY = document.scrollingElement.scrollHeight - window.innerHeight;
+    const endY = Math.max(0, Math.min(startY + archive.getBoundingClientRect().top - margin, maxY));
+    if (Math.abs(endY - startY) < 2) return;
+
+    event.preventDefault();
+    activeScroll?.abort();
+    const controller = new AbortController();
+    activeScroll = controller;
+    const options = { signal: controller.signal, passive: true };
+    const stop = () => controller.abort();
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown', 'popstate']) {
+      window.addEventListener(type, stop, options);
+    }
+    reduceMotion.addEventListener('change', stop, options);
+    if (location.hash !== archiveLink.hash) history.pushState(null, '', archiveLink.hash);
+    archive.setAttribute('tabindex', '-1');
+    archive.focus({ preventScroll: true });
+
+    const started = performance.now();
+    function step(now) {
+      if (controller.signal.aborted) return;
+      const progress = Math.min(1, Math.max(0, (now - started) / 600));
+      const eased = progress * progress * (3 - 2 * progress);
+      window.scrollTo({ top: startY + (endY - startY) * eased, behavior: 'instant' });
+      if (progress < 1) requestAnimationFrame(step);
+      else stop();
+    }
+    requestAnimationFrame(step);
+  });
+}
+
 const search = document.querySelector('#search');
 if (search) {
   const filters = [...document.querySelectorAll('[data-filter]')];
