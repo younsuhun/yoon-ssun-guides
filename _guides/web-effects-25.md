@@ -16,7 +16,7 @@ AI: Claude Code
 <p>저도 맥에 이 설정이 켜져 있어서 처음엔 사진인 줄 알았는데요. 아무리 봐도 안 움직이더라고요.... 끄고 새로 고침하니까 바로 움직였습니다!</p>
 <h3>확인하는 법</h3>
 <ol>
-<li>아래 <a href="#s5">릴스에 나온 사이트 5개</a>로 내려가 첫 화면의 구를 5초쯤 보세요.</li>
+<li>아래 <a href="#s5">릴스에 나온 사이트 4개</a>로 내려가 첫 화면의 구를 5초쯤 보세요.</li>
 <li>구 안의 무늬가 천천히 돌면 그대로 읽으시면 됩니다.</li>
 <li>전혀 안 움직이면 아래에서 내 기기를 골라 설정을 바꾸고, 이 페이지를 새로 고침하세요.</li>
 </ol>
@@ -85,7 +85,7 @@ AI: Claude Code
 <aside class="writing-check"><strong>효과가 안 보일 때</strong><p>사이트 파일을 더블클릭해서 열면 효과가 안 보입니다. 저도 파일로 바로 열어 봤는데요. 오른쪽 칸이 텅 비어 있더라고요.... 클로드 코드에 “브라우저에서 볼 수 있게 띄워 줘”라고 부탁하세요. 인터넷에 올린 사이트는 그대로 보입니다.</p></aside>
 <p>확인이 끝나면 사이트 폴더에 <code>.taste-skill</code> 폴더가 남아 있을 수 있는데요. 시험 때 클로드 코드는 지워도 된다고 안내했습니다. 직접 지워 보지는 않았습니다.</p>
 
-## 릴스에 나온 사이트 5개
+## 릴스에 나온 사이트 4개
 <p>아래 화면은 사진이 아니라 실제로 돌아가는 예시 사이트입니다. 효과가 그 자리에서 움직입니다! 효과를 보여 주려고 제가 만든 사이트라서 실제 서비스는 아닙니다. 속도도 실제 속도 그대로입니다.</p>
 <p>화면이 멈춰 있다면 <a href="#s1">맨 위의 확인 방법</a>을 보세요.</p>
 
@@ -106,12 +106,6 @@ AI: Claude Code
 <p><a href="../../assets/web-effects/demo/3-ascii.html">새 창에서 크게 보기</a></p>
 <p>효과 이름은 <code>ascii-shade</code>입니다. 오른쪽 칸에 넣었는데요. 이 효과는 모양을 구·구름·물결 중에서 고를 수 있습니다. 처음엔 구로 했다가 구슬, 지구본이랑 겹쳐서 물결로 바꿨습니다.</p>
 <div class="cmd"><code>taste-skill 효과 `ascii-shade`를 첫 화면 오른쪽 칸에 넣어 줘. 위에는 작은 입력창 하나만 올려 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
-
-<h3>업무 자동화 · 흐르는 신호</h3>
-<div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/4-grid.html" title="업무 자동화 · 흐르는 신호 예시 사이트"></iframe></div>
-<p><a href="../../assets/web-effects/demo/4-grid.html">새 창에서 크게 보기</a></p>
-<p>효과 이름은 <code>grid-pulse</code>입니다. 첫 화면 전체에 깔았습니다.</p>
-<div class="cmd"><code>taste-skill 효과 `grid-pulse`를 기능 카드 묶음 배경으로 깔아 줘.</code><button class="copy" type="button" data-copy>복사</button></div>
 
 <h3>해외 결제 · 도는 지구본</h3>
 <div class="demo-frame"><iframe data-src="../../assets/web-effects/demo/5-globe.html" title="해외 결제 · 도는 지구본 예시 사이트"></iframe></div>
