@@ -9,7 +9,7 @@ const state=designs.map(()=>({variant:0,view:0}));
 let page=0,saved=[];
 try{let data=JSON.parse(localStorage.getItem('deepfront-wishlist'));if(Array.isArray(data))saved=data.filter(id=>designs.some(d=>d.id===id))}catch{}
 const pic=(src,alt)=>'<img draggable="false" src="img/'+src+'.webp" alt="'+alt+'">';
-const cover='<article class="cover"><div class="coverphoto">'+pic('campaign','거리에서 블랙 바람막이를 입은 모습')+'</div><div class="covercopy"><small>FASHION JOURNAL　/　ISSUE 01</small><h1>MOVE<br><i>DIFFERENT.</i></h1><p>색다르게 움직여.</p><button data-go="1">첫 번째 룩 보기　→</button></div></article>';
+const cover='<article class="cover"><div class="coverphoto">'+pic('campaign','거리에서 블랙 바람막이를 입은 모습')+'</div><div class="covercopy"><small>FASHION JOURNAL　/　ISSUE 01</small><h1>MOVE<br><i>DIFFERENT.</i></h1><p>색다르게 움직여라</p><button data-go="1">첫 번째 룩 보기　→</button></div></article>';
 $('.track').innerHTML=cover+designs.map((d,i)=>'<article class="spread tone'+i+'" data-item="'+i+'"></article>').join('');
 function render(i){
  const d=designs[i],s=state[i],v=d.variants[s.variant],frame=v[s.view+1];
