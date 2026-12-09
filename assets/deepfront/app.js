@@ -44,6 +44,29 @@ $('#prev').onclick=()=>move(page-1);$('#next').onclick=()=>move(page+1);
 window.addEventListener('keydown',e=>{if(dlg.open)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(page+(e.key==='ArrowLeft'?-1:1))}});
 let start=null;
 $('.stage').addEventListener('pointerdown',e=>{if(!e.target.closest('button')&&e.isPrimary){start=[e.clientX,e.clientY];$('.stage').setPointerCapture(e.pointerId)}});
-$('.stage').addEventListener('pointerup',e=>{if(!start)return;const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)*1.4)move(page+(dx<0?1:-1))});
+$('.stage').addEventListener('pointerup',e=>{if(!start)return;const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;const delta=Math.abs(dy)>Math.abs(dx)?dy:dx;if(Math.abs(delta)>35)move(page+(delta<0?1:-1))});
 $('.stage').addEventListener('pointercancel',()=>start=null);
+// One page per wheel gesture, including its inertial tail.
+let lastWheel = -Infinity;
+let wheelDistance = 0;
+let wheelTurned = false;
+window.addEventListener('wheel', event => {
+  if (dlg.open || event.ctrlKey) return;
+  const delta = Math.abs(event.deltaY) >= Math.abs(event.deltaX) ? event.deltaY : event.deltaX;
+  if (!delta) return;
+  event.preventDefault();
+  const now = performance.now();
+  if (now - lastWheel > 180) {
+    wheelDistance = 0;
+    wheelTurned = false;
+  }
+  lastWheel = now;
+  if (wheelTurned) return;
+  const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? innerHeight : 1;
+  wheelDistance += delta * unit;
+  if (Math.abs(wheelDistance) >= 32) {
+    wheelTurned = true;
+    move(page + Math.sign(wheelDistance));
+  }
+}, { passive: false });
 window.addEventListener('hashchange',position);refresh();position();
