@@ -3,28 +3,47 @@ const designs=[
  {id:'track',name:'데님 트랙 와이드 팬츠',en:'DENIM TRACK PANTS',sub:'연청 · 멜란지 그레이',desc:'앞에서 보면 연청 와이드 진이에요. 옆으로 돌면 옆선을 따라 그레이 트랙 원단이 드러나고, 뒷면에는 큰 포켓 하나가 남습니다. 두 소재의 자리를 바꾼 버전도 함께 볼 수 있어요.',variants:[['연청 앞면',['앞','pants-front'],['옆','pants-side'],['뒤','pants-back']],['그레이 앞면',['앞','reverse-front'],['옆','reverse-side'],['뒤','reverse-back']]]},
  {id:'wave',name:'웨이브 포켓 데님 재킷',en:'WAVE POCKET JACKET',sub:'블리치드 블루 · 멜란지 그레이',desc:'밝게 워싱한 데님 앞판에 물결처럼 휘는 가슴 포켓 두 개를 얹었어요. 목에서 내려오는 절개선이 포켓 사이를 지나고, 몸을 돌리면 스웨트 등판 위로 블레이저처럼 긴 봉제선 두 줄이 보입니다.',variants:[['블리치드 블루',['앞','jacket-front'],['뒤','jacket-back']]]}
 ];
-const app=document.querySelector('#app');
-let saved=[];
-try{saved=JSON.parse(localStorage.getItem('deepfront-wishlist'))||[];if(!Array.isArray(saved))saved=[]}catch{}
-function updateCount(){document.querySelector('#count').textContent=saved.length}
-const img=(file,alt)=>'<img src="img/'+file+'.webp" alt="'+alt+'">';
-function cards(items){return '<div class="grid">'+items.map(d=>'<a class="card" href="#p/'+d.id+'"><div class="photo">'+img(d.variants[0][1][1],d.name)+'</div><div class="meta">'+d.en+'</div><h3>'+d.name+'</h3><small>'+d.sub+'</small></a>').join('')+'</div>'}
-const hero='<section class="hero"><div class="intro"><div class="kicker">DEEPFRONT　/　COLLECTION 01</div><h1>The First<br><em>Collection.</em></h1><p>움직일 때 다른 면이 보이는 일상복.</p><a class="cta" href="#collection">컬렉션 보기　↓</a></div><figure>'+img('campaign','도시의 거리에서 블랙 바람막이를 착용한 모습')+'<figcaption>LOOK 01　/　OFFSET SHELL</figcaption></figure></section>';
-let variant=0,view=0;
-function detail(d){
- const v=d.variants[variant],current=v[view+1];
- const buttons=(labels,index,key)=>labels.map((label,i)=>'<button data-'+key+'="'+i+'" aria-pressed="'+(i===index)+'">'+label+'</button>').join('');
- app.innerHTML='<section class="wrap"><a class="back" href="#collection">← 컬렉션</a><div class="detail"><div><div class="stage">'+img(current[1],d.name+' '+v[0]+' '+current[0])+'</div><div class="options">'+(v.length>2?buttons(v.slice(1).map(a=>a[0]),view,'view'):'')+'</div></div><div><div class="meta">'+d.en+'</div><h1>'+d.name+'</h1><p class="desc">'+d.desc+'</p><h3>디자인 옵션</h3><div class="options">'+buttons(d.variants.map(a=>a[0]),variant,'variant')+'</div><button class="wish" aria-pressed="'+saved.includes(d.id)+'">'+(saved.includes(d.id)?'♥ 찜 해제':'♡ 찜하기')+'</button><p class="muted">AI로 시각화한 디자인 시안입니다. 현재 판매 전입니다.</p></div></div></section>';
- app.querySelectorAll('[data-variant]').forEach(b=>b.onclick=()=>{variant=Number(b.dataset.variant);view=0;detail(d);app.querySelector('[data-variant="'+variant+'"]').focus({preventScroll:true})});
- app.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=Number(b.dataset.view);detail(d);app.querySelector('[data-view="'+view+'"]').focus({preventScroll:true})});
- app.querySelector('.wish').onclick=()=>{saved=saved.includes(d.id)?saved.filter(id=>id!==d.id):[...saved,d.id];try{localStorage.setItem('deepfront-wishlist',JSON.stringify(saved))}catch{}updateCount();detail(d);app.querySelector('.wish').focus({preventScroll:true})}
+const $=q=>document.querySelector(q);
+const pages=['cover',...designs.map(d=>'p/'+d.id)];
+const state=designs.map(()=>({variant:0,view:0}));
+let page=0,saved=[];
+try{let data=JSON.parse(localStorage.getItem('deepfront-wishlist'));if(Array.isArray(data))saved=data.filter(id=>designs.some(d=>d.id===id))}catch{}
+const pic=(src,alt)=>'<img draggable="false" src="img/'+src+'.webp" alt="'+alt+'">';
+const cover='<article class="cover"><div class="coverphoto">'+pic('campaign','거리에서 블랙 바람막이를 입은 모습')+'</div><div class="covercopy"><small>FASHION JOURNAL　/　ISSUE 01</small><h1>In<br><i>Motion.</i></h1><p>움직일 때 다른 면이 보이는 일상복.</p><button data-go="1">첫 번째 룩 보기　→</button></div></article>';
+$('.track').innerHTML=cover+designs.map((d,i)=>'<article class="spread tone'+i+'" data-item="'+i+'"></article>').join('');
+function render(i){
+ const d=designs[i],s=state[i],v=d.variants[s.variant],frame=v[s.view+1];
+ const opts=(labels,current,action)=>labels.map((l,j)=>'<button data-'+action+'="'+j+'" aria-pressed="'+(j===current)+'">'+l+'</button>').join('');
+ const panel=$('[data-item="'+i+'"]');
+ panel.innerHTML='<figure>'+pic(frame[1],d.name+' '+v[0]+' '+frame[0])+'<figcaption>FIG. 0'+(i+1)+'　/　'+frame[0]+'</figcaption></figure><section><small>LOOK　0'+(i+1)+'　/　03</small><h2>'+d.en.split(' ').slice(0,-1).join(' ')+'<br><i>'+d.en.split(' ').pop()+'</i></h2><h3>'+d.name+'</h3><p class="copy">'+['목깃을 열면 안쪽의 색이 드러납니다.','한 걸음에 연청과 그레이가 교차합니다.','물결 포켓에서 부드러운 스웨트 등판으로.'][i]+'</p><div class="opts">'+opts(d.variants.map(v=>v[0]),s.variant,'variant')+'</div>'+(v.length>2?'<div class="opts views">'+opts(v.slice(1).map(f=>f[0]),s.view,'view')+'</div>':'')+'<div class="actions"><button data-wish aria-pressed="'+saved.includes(d.id)+'">'+(saved.includes(d.id)?'♥ 찜 해제':'♡ 찜하기')+'</button><button data-note>디자인 노트 ↗</button></div></section>';
 }
-function route(){
- const hash=location.hash,d=designs.find(x=>hash==='#p/'+x.id);variant=0;view=0;
- document.title=(d?d.name:hash==='#saved'?'찜한 디자인':'The First Collection')+' — DEEPFRONT';
- if(d)detail(d);
- else if(hash==='#saved'){const items=designs.filter(x=>saved.includes(x.id));app.innerHTML='<section class="wrap"><div class="sect"><h1 class="title">찜한 디자인</h1><span>'+items.length+'벌</span></div>'+(items.length?cards(items):'<div class="empty"><p>아직 찜한 디자인이 없어요.</p><a class="back" href="#collection">컬렉션 둘러보기 →</a></div>')+'</section>'}
- else app.innerHTML=hero+'<section id="collection" class="wrap"><div class="sect"><h2>Collection</h2><span class="kicker">03 PIECES</span></div>'+cards(designs)+'</section>';
- if(hash==='#collection')document.querySelector('#collection').scrollIntoView();else window.scrollTo({top:0,behavior:'instant'});
+function refresh(){designs.forEach((_,i)=>render(i));$('#count').textContent=saved.length}
+function move(n){if(n>=0&&n<pages.length)location.hash=pages[n]}
+function position(){
+ page=Math.max(0,pages.indexOf(location.hash.slice(1)));$('.track').style.transform='translateX(-'+(page*100)+'%)';
+ Array.from($('.track').children).forEach((el,i)=>el.inert=i!==page);
+ $('#folio').textContent=(page?'LOOK 0'+page:'COVER')+'　 /　 '+String(page+1).padStart(2,'0')+' — 04';
+ $('#prev').disabled=page===0;$('#next').disabled=page===3;
+ document.title=(page?designs[page-1].name:'In Motion')+' — DEEPFRONT';
 }
-window.addEventListener('hashchange',route);updateCount();route();
+const dlg=$('dialog');
+function modal(title,html){dlg.querySelector('h2').textContent=title;$('#contents').innerHTML=html;dlg.showModal()}
+function directory(onlySaved){let list=designs.map((d,i)=>({d,i})).filter(({d})=>!onlySaved||saved.includes(d.id));modal(onlySaved?'찜한 디자인':'Contents',list.length?list.map(({d,i})=>'<button class="entry" data-go="'+(i+1)+'">'+pic(d.variants[0][1][1],d.name)+'<span><small>LOOK 0'+(i+1)+'</small><br>'+d.name+'</span>↗</button>').join(''):'<p>각 룩에서 ♡ 찜하기를 누르면 여기에 모여요.</p>')}
+$('#indexOpen').onclick=()=>directory(false);$('#savedOpen').onclick=()=>directory(true);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-go')){if(dlg.open)dlg.close();move(+b.dataset.go);return}
+ const panel=b.closest('[data-item]');if(!panel)return;const i=+panel.dataset.item,s=state[i],d=designs[i];let key;
+ if('variant' in b.dataset){s.variant=+b.dataset.variant;s.view=0;key='[data-variant="'+s.variant+'"]'}
+ else if('view' in b.dataset){s.view=+b.dataset.view;key='[data-view="'+s.view+'"]'}
+ else if('wish' in b.dataset){saved=saved.includes(d.id)?saved.filter(id=>id!==d.id):[...saved,d.id];try{localStorage.setItem('deepfront-wishlist',JSON.stringify(saved))}catch{}$('#count').textContent=saved.length;key='[data-wish]'}
+ else if('note' in b.dataset){modal(d.name,'<p>'+d.desc+'</p><p class="fine">100일간 GPT랑 패션 디자인하기 · AI 디자인 시안 · 판매 전</p>');return}
+ if(key){render(i);panel.querySelector(key).focus({preventScroll:true})}
+});
+$('#prev').onclick=()=>move(page-1);$('#next').onclick=()=>move(page+1);
+window.addEventListener('keydown',e=>{if(dlg.open)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(page+(e.key==='ArrowLeft'?-1:1))}});
+let start=null;
+$('.stage').addEventListener('pointerdown',e=>{if(!e.target.closest('button')&&e.isPrimary){start=[e.clientX,e.clientY];$('.stage').setPointerCapture(e.pointerId)}});
+$('.stage').addEventListener('pointerup',e=>{if(!start)return;const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null;if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)*1.4)move(page+(dx<0?1:-1))});
+$('.stage').addEventListener('pointercancel',()=>start=null);
+window.addEventListener('hashchange',position);refresh();position();
